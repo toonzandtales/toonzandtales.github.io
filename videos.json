@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T11:47:37.684Z",
+  "updated": "2026-11-29T07:00:04.803Z",
   "musicals": [
     {
       "slug": "wobble-town",
@@ -346,7 +346,15 @@
       ],
       "featured": false,
       "subtitle": "The Musical Series",
-      "episodes": [],
+      "episodes": [
+        {
+          "date": "2026-11-28T12:56:55.191Z",
+          "n": 2,
+          "title": "The Bouncy Parcel",
+          "id": "1g6mw7UJ4Ho",
+          "at": null
+        }
+      ],
       "schedule": [
         null,
         null,
