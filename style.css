@@ -30,7 +30,7 @@
   .kicker{margin:0 0 4px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.95rem;opacity:.8}
   .series{margin:0 0 10px;font-size:clamp(1.2rem,3.4vw,1.8rem);font-weight:800;color:var(--accent2)}
   header{padding:18px 0 10px;text-align:center}
-  h1{font-size:clamp(2rem,6vw,3.2rem);margin:0 0 8px}
+  h1,.bigname{font-size:clamp(2rem,6vw,3.2rem);margin:0 0 8px;font-weight:800}
   .tag{font-size:1.15rem;opacity:.85;margin:0}
   .hero img{width:100%;max-height:420px;object-fit:cover;border-radius:20px;display:block;margin:20px 0}
   .card{background:var(--card);border-radius:18px;padding:18px;margin:16px 0;box-shadow:0 2px 10px rgba(0,0,0,.08)}
@@ -54,3 +54,4 @@
 .pagehead{text-align:center;padding:18px 0 6px}
 .crumbs{font-size:.9rem;opacity:.8;text-align:center}
 .single{max-width:1000px;margin:0 auto}
+.lead{font-size:1.05rem;line-height:1.55;max-width:760px;margin:10px auto 18px;text-align:center}

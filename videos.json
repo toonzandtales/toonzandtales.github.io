@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T07:00:05.639Z",
+  "updated": "2026-12-01T01:32:20.402Z",
   "musicals": [
     {
       "slug": "wobble-town",
@@ -348,6 +348,13 @@
       "subtitle": "The Musical Series",
       "episodes": [
         {
+          "date": "2026-11-30T20:51:12.856Z",
+          "n": 1,
+          "title": "Special Delivery!",
+          "id": "egg6KB026IU",
+          "at": null
+        },
+        {
           "date": "2026-11-28T12:56:55.191Z",
           "n": 2,
           "title": "The Bouncy Parcel",
@@ -388,6 +395,12 @@
       "id": "dH3qv6Fz60w",
       "date": "2026-11-22T08:47:10.599Z",
       "key": "02-grandpa-bramble"
+    },
+    {
+      "title": "Duckie's Jingle Bell Christmas!",
+      "id": "b3i_wYnZRew",
+      "date": "2026-11-29T23:37:13.976Z",
+      "key": "50-duckie-jingle-bell-christmas"
     },
     {
       "title": "Fern's Gentle Wake-Up Song",
@@ -450,12 +463,6 @@
       "key": "26-snowy-christmas-up-north"
     },
     {
-      "title": "story-1795506126268-3a0r604z4",
-      "id": "WEVUctSM5xk",
-      "date": "2026-11-24T10:23:06.870Z",
-      "key": null
-    },
-    {
       "title": "Sunbeam Slumber Song",
       "id": "HuStrnHWPJk",
       "date": "2026-11-24T07:02:03.542Z",
@@ -477,67 +484,83 @@
   "shorts": [
     {
       "title": "Pip's Big Splash Day",
-      "id": "U56f0s_wBjw"
+      "id": "U56f0s_wBjw",
+      "key": "01-pip-the-puddle-frog"
     },
     {
       "title": "Marmalade's Parisian Day",
-      "id": "TzFqGktpkzI"
+      "id": "TzFqGktpkzI",
+      "key": "12-madame-marmalade"
     },
     {
       "title": "The Sofa Scavenger Shanty",
-      "id": "INZGyprFcrI"
+      "id": "INZGyprFcrI",
+      "key": "04-captain-biscuit"
     },
     {
       "title": "Bramble's Cozy Sunday Stew",
-      "id": "GIYrZ2pEJ_w"
+      "id": "GIYrZ2pEJ_w",
+      "key": "02-grandpa-bramble"
     },
     {
       "title": "Polite Paws and Roar",
-      "id": "Dga81PP4SZY"
+      "id": "Dga81PP4SZY",
+      "key": "09-dottie-dino"
     },
     {
       "title": "Mina's Stardust Count",
-      "id": "ZYbr4voJUFg"
+      "id": "ZYbr4voJUFg",
+      "key": "05-mina-moonbeam"
     },
     {
       "title": "Zuzu's Sky Swim",
-      "id": "wjUPsBioOWI"
+      "id": "wjUPsBioOWI",
+      "key": "03-zuzu-the-star-whale"
     },
     {
       "title": "Big Tom's Tasty Morning Mix",
-      "id": "_QBNHRAqLg0"
+      "id": "_QBNHRAqLg0",
+      "key": "08-big-tom-s-the-bear"
     },
     {
       "title": "Sir Sniffles' Great Courage Quest",
-      "id": "h5kc510QTtc"
+      "id": "h5kc510QTtc",
+      "key": "10-sir-sniffles-the-elephant"
     },
     {
       "title": "Fern's Gentle Wake-Up Song",
-      "id": "6etGftYBeEY"
+      "id": "6etGftYBeEY",
+      "key": "07-fern-the-forest-fairy"
     },
     {
       "title": "Boop's Town Twirl",
-      "id": "ImEvEWxZ5I4"
+      "id": "ImEvEWxZ5I4",
+      "key": "13-boop-the-balloon"
     },
     {
       "title": "Luli's Sea Light",
-      "id": "MGxtZc-0SLA"
+      "id": "MGxtZc-0SLA",
+      "key": "11-luli-the-lantern-fish"
     },
     {
       "title": "Kiwi's Sporty Shout",
-      "id": "I4-RQiTQv60"
+      "id": "I4-RQiTQv60",
+      "key": "14-coach-kiwi"
     },
     {
       "title": "Sunbeam Slumber Song",
-      "id": "IyvuXJACYfQ"
+      "id": "IyvuXJACYfQ",
+      "key": "15-nana-nightingale"
     },
     {
       "title": "Fizzle's Wobble Wobble Dance!",
-      "id": "jQXJ9HHXlmc"
+      "id": "jQXJ9HHXlmc",
+      "key": "21-fizzle-wobble-dance"
     },
     {
       "title": "Snowy Christmas Up North!",
-      "id": "tA7GkIdADXE"
+      "id": "tA7GkIdADXE",
+      "key": "26-snowy-christmas-up-north"
     }
   ]
 }
