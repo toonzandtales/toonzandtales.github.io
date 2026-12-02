@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T07:00:11.361Z",
+  "updated": "2026-12-02T07:56:14.075Z",
   "musicals": [
     {
       "slug": "wobble-town",
@@ -491,92 +491,110 @@
     {
       "title": "Pip's Big Splash Day",
       "id": "U56f0s_wBjw",
-      "key": "01-pip-the-puddle-frog"
+      "key": "01-pip-the-puddle-frog",
+      "date": "2026-11-24T06:01:15.200Z"
     },
     {
       "title": "Marmalade's Parisian Day",
       "id": "TzFqGktpkzI",
-      "key": "12-madame-marmalade"
+      "key": "12-madame-marmalade",
+      "date": "2026-11-24T06:01:20.372Z"
     },
     {
       "title": "The Sofa Scavenger Shanty",
       "id": "INZGyprFcrI",
-      "key": "04-captain-biscuit"
+      "key": "04-captain-biscuit",
+      "date": "2026-11-24T06:01:25.310Z"
     },
     {
       "title": "Bramble's Cozy Sunday Stew",
       "id": "GIYrZ2pEJ_w",
-      "key": "02-grandpa-bramble"
+      "key": "02-grandpa-bramble",
+      "date": "2026-11-24T06:01:30.983Z"
     },
     {
       "title": "Polite Paws and Roar",
       "id": "Dga81PP4SZY",
-      "key": "09-dottie-dino"
+      "key": "09-dottie-dino",
+      "date": "2026-11-24T06:01:42.366Z"
     },
     {
       "title": "Mina's Stardust Count",
       "id": "ZYbr4voJUFg",
-      "key": "05-mina-moonbeam"
+      "key": "05-mina-moonbeam",
+      "date": "2026-11-24T06:01:47.433Z"
     },
     {
       "title": "Zuzu's Sky Swim",
       "id": "wjUPsBioOWI",
-      "key": "03-zuzu-the-star-whale"
+      "key": "03-zuzu-the-star-whale",
+      "date": "2026-11-24T06:01:51.690Z"
     },
     {
       "title": "Big Tom's Tasty Morning Mix",
       "id": "_QBNHRAqLg0",
-      "key": "08-big-tom-s-the-bear"
+      "key": "08-big-tom-s-the-bear",
+      "date": "2026-11-24T06:01:56.271Z"
     },
     {
       "title": "Sir Sniffles' Great Courage Quest",
       "id": "h5kc510QTtc",
-      "key": "10-sir-sniffles-the-elephant"
+      "key": "10-sir-sniffles-the-elephant",
+      "date": "2026-11-24T06:02:01.459Z"
     },
     {
       "title": "Fern's Gentle Wake-Up Song",
       "id": "6etGftYBeEY",
-      "key": "07-fern-the-forest-fairy"
+      "key": "07-fern-the-forest-fairy",
+      "date": "2026-11-24T06:02:06.698Z"
     },
     {
       "title": "Boop's Town Twirl",
       "id": "ImEvEWxZ5I4",
-      "key": "13-boop-the-balloon"
+      "key": "13-boop-the-balloon",
+      "date": "2026-11-24T06:02:11.680Z"
     },
     {
       "title": "Luli's Sea Light",
       "id": "MGxtZc-0SLA",
-      "key": "11-luli-the-lantern-fish"
+      "key": "11-luli-the-lantern-fish",
+      "date": "2026-11-24T06:02:17.134Z"
     },
     {
       "title": "Kiwi's Sporty Shout",
       "id": "I4-RQiTQv60",
-      "key": "14-coach-kiwi"
+      "key": "14-coach-kiwi",
+      "date": "2026-11-24T06:02:27.484Z"
     },
     {
       "title": "Sunbeam Slumber Song",
       "id": "IyvuXJACYfQ",
-      "key": "15-nana-nightingale"
+      "key": "15-nana-nightingale",
+      "date": "2026-11-24T07:10:56.929Z"
     },
     {
       "title": "Fizzle's Wobble Wobble Dance!",
       "id": "jQXJ9HHXlmc",
-      "key": "21-fizzle-wobble-dance"
+      "key": "21-fizzle-wobble-dance",
+      "date": "2026-11-24T13:55:12.208Z"
     },
     {
       "title": "Snowy Christmas Up North!",
       "id": "tA7GkIdADXE",
-      "key": "26-snowy-christmas-up-north"
+      "key": "26-snowy-christmas-up-north",
+      "date": "2026-11-24T23:12:56.725Z"
     },
     {
       "title": "The Great Christmas Candyland Dance!",
       "id": "chQYNaPO13U",
-      "key": "52-christmas-candyland-dance"
+      "key": "52-christmas-candyland-dance",
+      "date": "2026-11-29T16:48:38.634Z"
     },
     {
       "title": "Duckie's Jingle Bell Christmas!",
       "id": "wDp3nDcK1Ko",
-      "key": "50-duckie-jingle-bell-christmas"
+      "key": "50-duckie-jingle-bell-christmas",
+      "date": "2026-11-29T23:39:17.386Z"
     }
   ]
 }
