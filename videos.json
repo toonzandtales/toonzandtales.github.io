@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T09:15:44.551Z",
+  "updated": "2026-12-02T07:00:11.361Z",
   "musicals": [
     {
       "slug": "wobble-town",
@@ -469,6 +469,12 @@
       "key": "15-nana-nightingale"
     },
     {
+      "title": "The Great Christmas Candyland Dance!",
+      "id": "XrnfbO0JEpc",
+      "date": "2026-11-29T16:45:43.882Z",
+      "key": "52-christmas-candyland-dance"
+    },
+    {
       "title": "The Sofa Scavenger Shanty",
       "id": "3wJ2c8BfStg",
       "date": "2026-11-22T04:47:34.574Z",
@@ -561,6 +567,16 @@
       "title": "Snowy Christmas Up North!",
       "id": "tA7GkIdADXE",
       "key": "26-snowy-christmas-up-north"
+    },
+    {
+      "title": "The Great Christmas Candyland Dance!",
+      "id": "chQYNaPO13U",
+      "key": "52-christmas-candyland-dance"
+    },
+    {
+      "title": "Duckie's Jingle Bell Christmas!",
+      "id": "wDp3nDcK1Ko",
+      "key": "50-duckie-jingle-bell-christmas"
     }
   ]
 }
