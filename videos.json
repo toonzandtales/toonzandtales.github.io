@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T07:00:29.059Z",
+  "updated": "2026-12-04T07:00:10.892Z",
   "musicals": [
     {
       "slug": "wobble-town",
@@ -457,6 +457,12 @@
       "key": "09-dottie-dino"
     },
     {
+      "title": "Santa Left Me a Present!",
+      "id": "hHWNVG1oRaE",
+      "date": "2026-11-24T16:38:34.592Z",
+      "key": "23-santa-left-me-a-present"
+    },
+    {
       "title": "Sir Sniffles' Great Courage Quest",
       "id": "NRtEDHcsw28",
       "date": "2026-11-22T21:17:56.061Z",
@@ -583,6 +589,12 @@
       "id": "jQXJ9HHXlmc",
       "key": "21-fizzle-wobble-dance",
       "date": "2026-11-24T13:55:12.208Z"
+    },
+    {
+      "title": "Santa Left Me a Present!",
+      "id": "pQNmiBJvf_M",
+      "key": "23-santa-left-me-a-present",
+      "date": "2026-11-24T16:42:23.890Z"
     },
     {
       "title": "Snowy Christmas Up North!",
