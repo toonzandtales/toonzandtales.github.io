@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T07:00:10.892Z",
+  "updated": "2026-12-05T07:00:14.084Z",
   "musicals": [
     {
       "slug": "wobble-town",
@@ -397,6 +397,12 @@
       "key": "02-grandpa-bramble"
     },
     {
+      "title": "Christmas in the Sunshine!",
+      "id": "q-0nhjcSQK8",
+      "date": "2026-11-24T21:12:34.412Z",
+      "key": "25-christmas-in-the-sunshine"
+    },
+    {
       "title": "Duckie's Jingle Bell Christmas!",
       "id": "b3i_wYnZRew",
       "date": "2026-11-29T23:37:13.976Z",
@@ -595,6 +601,12 @@
       "id": "pQNmiBJvf_M",
       "key": "23-santa-left-me-a-present",
       "date": "2026-11-24T16:42:23.890Z"
+    },
+    {
+      "title": "Christmas in the Sunshine!",
+      "id": "Z3T2qjeGD9E",
+      "key": "25-christmas-in-the-sunshine",
+      "date": "2026-11-24T21:18:36.311Z"
     },
     {
       "title": "Snowy Christmas Up North!",
