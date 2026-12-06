@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T07:00:14.084Z",
+  "updated": "2026-12-06T07:00:28.112Z",
   "musicals": [
     {
       "slug": "wobble-town",
@@ -427,6 +427,12 @@
       "key": "21-fizzle-wobble-dance"
     },
     {
+      "title": "I Rode with Santa!",
+      "id": "N3S861x-tHI",
+      "date": "2026-11-24T21:45:23.362Z",
+      "key": "24-i-rode-with-santa"
+    },
+    {
       "title": "Kiwi's Sporty Shout",
       "id": "U7VggjkKGWQ",
       "date": "2026-11-24T04:38:00.660Z",
@@ -607,6 +613,12 @@
       "id": "Z3T2qjeGD9E",
       "key": "25-christmas-in-the-sunshine",
       "date": "2026-11-24T21:18:36.311Z"
+    },
+    {
+      "title": "I Rode with Santa!",
+      "id": "GBh6JxIP10o",
+      "key": "24-i-rode-with-santa",
+      "date": "2026-11-24T21:48:03.567Z"
     },
     {
       "title": "Snowy Christmas Up North!",
