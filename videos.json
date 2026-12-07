@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T07:00:28.112Z",
+  "updated": "2026-12-07T07:00:08.096Z",
   "musicals": [
     {
       "slug": "wobble-town",
@@ -475,6 +475,12 @@
       "key": "23-santa-left-me-a-present"
     },
     {
+      "title": "Santa Town Christmas Fête!",
+      "id": "TGJosPCm3eQ",
+      "date": "2026-12-01T10:34:46.415Z",
+      "key": "51-santa-town-christmas-fete"
+    },
+    {
       "title": "Sir Sniffles' Great Courage Quest",
       "id": "NRtEDHcsw28",
       "date": "2026-11-22T21:17:56.061Z",
@@ -643,6 +649,12 @@
       "id": "wDp3nDcK1Ko",
       "key": "50-duckie-jingle-bell-christmas",
       "date": "2026-11-29T23:39:17.386Z"
+    },
+    {
+      "title": "Santa Town Christmas Fête!",
+      "id": "_E5doyyS0pY",
+      "key": "51-santa-town-christmas-fete",
+      "date": "2026-11-30T10:12:41.504Z"
     }
   ]
 }
