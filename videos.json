@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T07:00:25.796Z",
+  "updated": "2026-12-09T07:00:24.620Z",
   "musicals": [
     {
       "slug": "wobble-town",
@@ -499,6 +499,12 @@
       "key": "15-nana-nightingale"
     },
     {
+      "title": "The Christmas Cookie Dance!",
+      "id": "FopSxtWy0P8",
+      "date": "2026-12-01T02:25:25.174Z",
+      "key": "54-christmas-cookie-dance"
+    },
+    {
       "title": "The Great Christmas Candyland Dance!",
       "id": "XrnfbO0JEpc",
       "date": "2026-11-29T16:45:43.882Z",
@@ -655,6 +661,12 @@
       "id": "_E5doyyS0pY",
       "key": "51-santa-town-christmas-fete",
       "date": "2026-11-30T10:12:41.504Z"
+    },
+    {
+      "title": "The Christmas Cookie Dance!",
+      "id": "kae1cigMoDQ",
+      "key": "54-christmas-cookie-dance",
+      "date": "2026-12-01T02:34:52.509Z"
     }
   ]
 }
