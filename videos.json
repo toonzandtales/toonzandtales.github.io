@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T07:00:24.620Z",
+  "updated": "2026-12-10T07:00:11.392Z",
   "musicals": [
     {
       "slug": "wobble-town",
@@ -479,6 +479,12 @@
       "id": "TGJosPCm3eQ",
       "date": "2026-12-01T10:34:46.415Z",
       "key": "51-santa-town-christmas-fete"
+    },
+    {
+      "title": "Santa's Magical Toy Workshop!",
+      "id": "cp8FOexu_1I",
+      "date": "2026-12-01T11:53:06.892Z",
+      "key": "53-santas-magical-toy-workshop"
     },
     {
       "title": "Sir Sniffles' Great Courage Quest",
