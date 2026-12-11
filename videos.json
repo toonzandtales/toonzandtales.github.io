@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T07:00:11.392Z",
+  "updated": "2026-12-11T07:00:22.478Z",
   "musicals": [
     {
       "slug": "wobble-town",
@@ -523,6 +523,12 @@
       "key": "04-captain-biscuit"
     },
     {
+      "title": "Twig's Twinkly Treetop!",
+      "id": "M-xHFDKytZk",
+      "date": "2026-12-01T18:14:40.065Z",
+      "key": "55-twig-twinkly-treetop"
+    },
+    {
       "title": "Zuzu's Sky Swim",
       "id": "DzsxuQw3p8Q",
       "date": "2026-11-22T16:33:25.441Z",
@@ -673,6 +679,18 @@
       "id": "kae1cigMoDQ",
       "key": "54-christmas-cookie-dance",
       "date": "2026-12-01T02:34:52.509Z"
+    },
+    {
+      "title": "Santa's Magical Toy Workshop!",
+      "id": "5aBdFKb7LFI",
+      "key": "53-santas-magical-toy-workshop",
+      "date": "2026-12-01T12:15:27.186Z"
+    },
+    {
+      "title": "Twig's Twinkly Treetop!",
+      "id": "yvP3s0nYMww",
+      "key": "55-twig-twinkly-treetop",
+      "date": "2026-12-01T18:17:17.694Z"
     }
   ]
 }
