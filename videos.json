@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T07:00:22.478Z",
+  "updated": "2026-12-12T07:00:25.793Z",
   "musicals": [
     {
       "slug": "wobble-town",
@@ -385,6 +385,12 @@
       "key": "08-big-tom-s-the-bear"
     },
     {
+      "title": "Birch's Jingle Antlers!",
+      "id": "qd_JE-L0p9k",
+      "date": "2026-12-02T04:16:00.431Z",
+      "key": "56-birch-jingle-antlers"
+    },
+    {
       "title": "Boop's Town Twirl",
       "id": "Zn1jbiu3cwc",
       "date": "2026-11-23T03:12:33.052Z",
@@ -691,6 +697,12 @@
       "id": "yvP3s0nYMww",
       "key": "55-twig-twinkly-treetop",
       "date": "2026-12-01T18:17:17.694Z"
+    },
+    {
+      "title": "Birch's Jingle Antlers!",
+      "id": "P4L-PEM1TVM",
+      "key": "56-birch-jingle-antlers",
+      "date": "2026-12-02T04:18:28.321Z"
     }
   ]
 }
