@@ -10,59 +10,8 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<style>
-  :root{--bg:#fff8e8;--ink:#2a2a40;--card:#ffffff;--accent:#e5484d;--accent2:#2f6fe0;--soft:#ffe8b0;--line:#f0dfb6}
-  @media (prefers-color-scheme:dark){:root{--bg:#1c1b2e;--ink:#f5f1e6;--card:#2a2942;--soft:#3a3860;--line:#3a3860;--accent:#ff6b6b;--accent2:#6aa0ff}}
-  *{box-sizing:border-box}
-  body{margin:0;font-family:"Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
-  a{color:var(--accent2)}
-  .wrap{max-width:1500px;margin:0 auto;padding:0 16px}
-  .layout{display:grid;gap:24px;grid-template-columns:minmax(0,1fr);grid-template-areas:"main" "songs" "shorts"}
-  .layout>main{grid-area:main;min-width:0}
-  .layout>#songs{grid-area:songs}
-  .layout>#shorts{grid-area:shorts}
-  @media (min-width:1100px){
-    .layout{grid-template-columns:230px minmax(0,1fr) 300px;grid-template-areas:"shorts main songs"}
-    .layout>aside{position:sticky;top:64px;align-self:start;max-height:calc(100vh - 76px);overflow:auto;padding-right:6px}
-  }
-  @keyframes flash{0%{box-shadow:0 0 0 0 var(--accent)}30%{box-shadow:0 0 0 6px var(--accent)}100%{box-shadow:0 0 0 0 transparent}}
-  aside.flash{animation:flash 1.4s ease-out;border-radius:16px}
-  aside h2{margin:6px 0 10px;font-size:1.3rem}
-  aside .grid{grid-template-columns:1fr;gap:12px}
-  aside .card{margin:0;padding:12px}
-  #shorts .thumb{padding-top:120%}
-  #songs .thumb{padding-top:56.25%}
-  @media (min-width:700px) and (max-width:1099px){aside .grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}}
-  html{scroll-padding-top:64px;scroll-behavior:smooth}
-  nav{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;padding:14px 0;font-weight:600;position:sticky;top:0;z-index:50;background:var(--bg);box-shadow:0 0 0 100vmax var(--bg);clip-path:inset(0 -100vmax);border-bottom:1px solid var(--line)}
-  nav a{text-decoration:none}
-  nav{align-items:center}
-  nav .brand{display:flex;align-items:center;margin-right:10px}
-  nav .brand img{height:46px;width:auto;display:block}
-  .kicker{margin:0 0 4px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:.95rem;opacity:.8}
-  .series{margin:0 0 10px;font-size:clamp(1.2rem,3.4vw,1.8rem);font-weight:800;color:var(--accent2)}
-  header{padding:18px 0 10px;text-align:center}
-  h1,.bigname{font-size:clamp(2rem,6vw,3.2rem);margin:0 0 8px;font-weight:800}
-  .tag{font-size:1.15rem;opacity:.85;margin:0}
-  .hero img{width:100%;max-height:420px;object-fit:cover;border-radius:20px;display:block;margin:20px 0}
-  .card{background:var(--card);border-radius:18px;padding:18px;margin:16px 0;box-shadow:0 2px 10px rgba(0,0,0,.08)}
-  .next{background:var(--soft);text-align:center}
-  #count{font-size:clamp(1.4rem,5vw,2.2rem);font-weight:700;margin:6px 0}
-  .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:999px;margin:6px 6px 6px 0}
-  .btn.alt{background:var(--accent2)}
-  .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}
-  .frame{position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden;background:#000}
-  .frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-  .soon{display:grid;place-items:center;text-align:center;background:var(--soft);border-radius:14px;padding:30px 12px;min-height:150px}
-  .thumb{display:block;position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden;background:#222}
-  .thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-  .short .thumb{padding-top:140%}
-  h2{margin:34px 0 10px;font-size:1.6rem}
-  h3{margin:10px 0 6px;font-size:1.05rem}
-  ul.crew{padding-left:20px;margin:0}
-  .empty{opacity:.7}
-  footer{text-align:center;opacity:.75;font-size:.9rem;padding:30px 0 40px}
-</style>
+<link rel="stylesheet" href="/style.css">
+
 
 
 
@@ -94,14 +43,23 @@
 
   <div class="layout">
   <main>
-  <header>
-    <h1 class="kicker">Toonz and Tales: kids songs, Christmas songs and story-song musicals</h1>
-    <p class="bigname" id="seriesName">Wobble Town Rescue Crew</p>
-    <p class="series" id="seriesSub">The Musical Series</p>
-    <p class="tag">Sing along, clap and dance with our animal friends. New Christmas songs every day until 20 December!</p>
-  </header>
+  <section class="hero-card">
+    <div>
+      <h1 class="kicker">Toonz and Tales: kids songs, Christmas songs and story-song musicals</h1>
+      <p class="bigname" id="seriesName">Wobble Town Rescue Crew</p>
+      <p class="series" id="seriesSub">The Musical Series</p>
+      <p class="tag">Sing along, clap and dance with our animal friends. New songs and episodes all the time, free on YouTube.</p>
+      <p style="margin:14px 0 0"><a class="btn" href="https://www.youtube.com/@ToonzAndTales?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a> <a class="btn alt" href="/christmas/">Christmas songs</a></p>
+      <ul class="chips" id="stats" aria-label="What is on the channel"></ul>
+    </div>
+    <img src="crew.jpg" alt="Fizzle the penguin, Tammy the monkey, Biscuit the bunny and Duckie the duckling" width="1200" height="800">
+  </section>
 
-  <div class="hero"><img src="crew.jpg" alt="Fizzle the penguin, Tammy the monkey, Biscuit the bunny and Duckie the duckling"></div>
+  <section class="xmas-banner" id="xmasBanner" hidden>
+    <div><strong id="xmasText"></strong><div>A jingly sing-along for every day of December.</div></div>
+    <a class="btn" href="/christmas/">Sing Christmas songs</a>
+  </section>
+
 
   <section class="card next" aria-live="polite">
     <h2 style="margin-top:0">Coming up next</h2>
@@ -121,12 +79,12 @@
 
   <section id="crew" class="card">
     <h2 style="margin-top:0">Meet the crew</h2>
-    <ul class="crew">
-      <li><b>Fizzle</b>, the round blue-and-white penguin who wobbles to the rescue.</li>
-      <li><b>Tammy</b>, the quick little monkey who swings and stretches.</li>
-      <li><b>Biscuit</b>, the fluffy bunny who hops and spots the clues.</li>
-      <li><b>Duckie</b>, the little yellow duckling who zooms ahead.</li>
-    </ul>
+    <div class="crewgrid">
+      <div><b>Fizzle</b>the round blue-and-white penguin who wobbles to the rescue.</div>
+      <div><b>Tammy</b>the quick little monkey who swings and stretches.</div>
+      <div><b>Biscuit</b>the fluffy bunny who hops and spots the clues.</div>
+      <div><b>Duckie</b>the little yellow duckling who zooms ahead.</div>
+    </div>
   </section>
 
   <section id="grownups" class="card">
@@ -155,7 +113,8 @@
   
                   
                                 
-                                        <!--STATIC-INDEX-->
+                                        
+      <!--STATIC-INDEX-->
 <div id="static-index"><h2>All videos</h2><h3>Wobble Town Rescue Crew</h3><p>In every episode the crew helps someone in Wobble Town, and a mystery knot keeps turning up. Who is tying them? Watch in order!</p><ol><li><a href="/watch/CPR_nVhjciA/">Ep 1: The Runaway Cake</a></li><li><a href="/watch/EFDD4lKEcRw/">Ep 2: Kite in the Clock Tower</a></li><li><a href="/watch/o8t3OgO5hTk/">Ep 3: The Great Puddle Flood</a></li><li><a href="/watch/JD1Y1QCQhE8/">Ep 4: Biscuit's Lost Carrots</a></li><li><a href="/watch/JOqmZbG6F6w/">Ep 5: Stuck in the Slide</a></li><li><a href="/watch/GDl3bzOwZBI/">Ep 6: The Wobbly Bridge</a></li><li><a href="/watch/JFFq_adfF-s/">Ep 7: Night of the Missing Lanterns</a></li><li><a href="/watch/PeYBXAt1AbM/">Ep 8: The Big Storm Dash</a></li><li><a href="/watch/IuHzzAuGcpc/">Ep 9: Who Ties the Knots?</a></li><li><a href="/watch/DpkogDtFCg0/">Ep 10: The Welcome Party</a></li></ol><h3>Coral Cove Crew</h3><p>A little reef band sings its way through ocean adventures, and someone keeps leaving shiny musical shells. Who is it? Watch in order!</p><ol><li><a href="/watch/Fs_ZXNLPNmo/">Ep 1: The Shiny Shell</a></li><li><a href="/watch/fFOhlFu6A7g/">Ep 2: Sockie's Lost Socks</a></li><li><a href="/watch/bML307P9cXs/">Ep 3: The Sleepy Whale Lullaby</a></li><li><a href="/watch/9LSqRh8Xf_M/">Ep 4: Bubble Trouble</a></li><li><a href="/watch/Mb8L5OPQTbo/">Ep 5: Mossy's Slow Race</a></li><li><a href="/watch/kY9aLu0kCXI/">Ep 6: The Kelp Forest Echo</a></li><li><a href="/watch/qDb-1V7A5To/">Ep 7: Tilly Comes to Visit</a></li><li><a href="/watch/YvOQ7xKvDCI/">Ep 8: The Stormy Sea Song</a></li><li><a href="/watch/bkOdQZMfegM/">Ep 9: Who Leaves the Shells?</a></li><li><a href="/watch/_S3hdi95l1U/">Ep 10: The Great Reef Concert</a></li></ol><h3>The Wattle Hill Posties</h3><p>Four bush friends deliver parcels all over Wattle Hill, and a mystery parcel with a gold star keeps turning up. Who is sending them? Watch in order!</p><ol></ol><h3>Songs</h3><ul><li><a href="/watch/O6t5YRpxV4g/">Big Tom's Tasty Morning Mix</a></li><li><a href="/watch/qd_JE-L0p9k/">Birch's Jingle Antlers!</a></li><li><a href="/watch/Zn1jbiu3cwc/">Boop's Town Twirl</a></li><li><a href="/watch/dH3qv6Fz60w/">Bramble's Cozy Sunday Stew</a></li><li><a href="/watch/q-0nhjcSQK8/">Christmas in the Sunshine!</a></li><li><a href="/watch/b3i_wYnZRew/">Duckie's Jingle Bell Christmas!</a></li><li><a href="/watch/NmnBlaNZJoE/">Fern's Gentle Wake-Up Song</a></li><li><a href="/watch/054_3AlNmoI/">Fizzle's Christmas Wobble!</a></li><li><a href="/watch/R0XeqkVaxcA/">Fizzle's Wobble Wobble Dance!</a></li><li><a href="/watch/N3S861x-tHI/">I Rode with Santa!</a></li><li><a href="/watch/U7VggjkKGWQ/">Kiwi's Sporty Shout</a></li><li><a href="/watch/8pnJaQfLN9A/">Luli's Sea Light</a></li><li><a href="/watch/Ny1HU6Z0jtk/">Marmalade's Parisian Day</a></li><li><a href="/watch/t1vUrQsjlvI/">Mina's Stardust Count</a></li><li><a href="/watch/-ytxK56r62A/">Pip's Big Splash Day</a></li><li><a href="/watch/LEQ7MlkByX8/">Polite Paws and Roar</a></li><li><a href="/watch/hHWNVG1oRaE/">Santa Left Me a Present!</a></li><li><a href="/watch/TGJosPCm3eQ/">Santa Town Christmas Fête!</a></li><li><a href="/watch/cp8FOexu_1I/">Santa's Magical Toy Workshop!</a></li><li><a href="/watch/NRtEDHcsw28/">Sir Sniffles' Great Courage Quest</a></li><li><a href="/watch/XynFuMLat4A/">Snowy Christmas Up North!</a></li><li><a href="/watch/-r8vPSV4Kgk/">Sockie's Eight Stockings!</a></li><li><a href="/watch/HuStrnHWPJk/">Sunbeam Slumber Song</a></li><li><a href="/watch/FopSxtWy0P8/">The Christmas Cookie Dance!</a></li><li><a href="/watch/XrnfbO0JEpc/">The Great Christmas Candyland Dance!</a></li><li><a href="/watch/3wJ2c8BfStg/">The Sofa Scavenger Shanty</a></li><li><a href="/watch/M-xHFDKytZk/">Twig's Twinkly Treetop!</a></li><li><a href="/watch/DzsxuQw3p8Q/">Zuzu's Sky Swim</a></li></ul><h3>Shorts</h3><ul><li><a href="/watch/U56f0s_wBjw/">Pip's Big Splash Day</a></li><li><a href="/watch/TzFqGktpkzI/">Marmalade's Parisian Day</a></li><li><a href="/watch/INZGyprFcrI/">The Sofa Scavenger Shanty</a></li><li><a href="/watch/GIYrZ2pEJ_w/">Bramble's Cozy Sunday Stew</a></li><li><a href="/watch/Dga81PP4SZY/">Polite Paws and Roar</a></li><li><a href="/watch/ZYbr4voJUFg/">Mina's Stardust Count</a></li><li><a href="/watch/wjUPsBioOWI/">Zuzu's Sky Swim</a></li><li><a href="/watch/_QBNHRAqLg0/">Big Tom's Tasty Morning Mix</a></li><li><a href="/watch/h5kc510QTtc/">Sir Sniffles' Great Courage Quest</a></li><li><a href="/watch/6etGftYBeEY/">Fern's Gentle Wake-Up Song</a></li><li><a href="/watch/ImEvEWxZ5I4/">Boop's Town Twirl</a></li><li><a href="/watch/MGxtZc-0SLA/">Luli's Sea Light</a></li><li><a href="/watch/I4-RQiTQv60/">Kiwi's Sporty Shout</a></li><li><a href="/watch/IyvuXJACYfQ/">Sunbeam Slumber Song</a></li><li><a href="/watch/jQXJ9HHXlmc/">Fizzle's Wobble Wobble Dance!</a></li><li><a href="/watch/pQNmiBJvf_M/">Santa Left Me a Present!</a></li><li><a href="/watch/Z3T2qjeGD9E/">Christmas in the Sunshine!</a></li><li><a href="/watch/GBh6JxIP10o/">I Rode with Santa!</a></li><li><a href="/watch/tA7GkIdADXE/">Snowy Christmas Up North!</a></li><li><a href="/watch/DvQvg5FMQgI/">Fizzle's Christmas Wobble!</a></li><li><a href="/watch/chQYNaPO13U/">The Great Christmas Candyland Dance!</a></li><li><a href="/watch/wDp3nDcK1Ko/">Duckie's Jingle Bell Christmas!</a></li><li><a href="/watch/_E5doyyS0pY/">Santa Town Christmas Fête!</a></li><li><a href="/watch/kae1cigMoDQ/">The Christmas Cookie Dance!</a></li><li><a href="/watch/5aBdFKb7LFI/">Santa's Magical Toy Workshop!</a></li><li><a href="/watch/yvP3s0nYMww/">Twig's Twinkly Treetop!</a></li><li><a href="/watch/P4L-PEM1TVM/">Birch's Jingle Antlers!</a></li></ul><p><a href="https://www.youtube.com/@ToonzAndTales" target="_blank" rel="noopener">Toonz and Tales on YouTube</a></p></div>
 <!--/STATIC-INDEX-->
   <footer>&copy; 2026 Toonz and Tales. All rights reserved. <a href="/copyright/">Copyright and use</a></footer>
@@ -255,6 +214,23 @@
     });
   });
   var navClicks=true;
+  fetch("videos.json").then(function(r){return r.json();}).then(function(d){
+    var s=document.getElementById("stats"), eps=(d.musicals||[]).reduce(function(n,m){return n+(m.episodes||[]).length;},0);
+    [[(d.songs||[]).length,"songs"],[(d.shorts||[]).length,"Shorts"],[eps,"musical episodes"]].forEach(function(x){ if(x[0]) s.appendChild(el("li",null,x[0]+" "+x[1])); });
+  }).catch(function(){});
+  (function(){
+    var now=new Date(), y=now.getFullYear(), days=Math.round((new Date(y,11,25)-new Date(y,now.getMonth(),now.getDate()))/864e5);
+    if(now.getMonth()===11 && days>=0){
+      document.getElementById("xmasText").textContent = days===0 ? "Merry Christmas!" : days+" sleep"+(days===1?"":"s")+" until Christmas!";
+      document.getElementById("xmasBanner").hidden=false;
+    }
+    if(now.getMonth()===11 && !matchMedia("(prefers-reduced-motion:reduce)").matches){
+      var sn=el("div"); sn.id="snow"; sn.setAttribute("aria-hidden","true");
+      for(var i=0;i<26;i++){ var f=el("i",null,"❄"); f.style.left=(Math.random()*100)+"%"; f.style.fontSize=(10+Math.random()*14)+"px"; f.style.animationDuration=(9+Math.random()*10)+"s"; f.style.animationDelay=(-Math.random()*15)+"s"; sn.appendChild(f); }
+      document.body.appendChild(sn);
+    }
+  })();
+
 </script>
 </body>
 </html>
