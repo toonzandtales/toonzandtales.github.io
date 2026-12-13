@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T07:00:25.793Z",
+  "updated": "2026-12-13T00:45:28.466Z",
   "musicals": [
     {
       "slug": "wobble-town",
@@ -503,6 +503,12 @@
       "id": "XynFuMLat4A",
       "date": "2026-11-24T23:09:25.075Z",
       "key": "26-snowy-christmas-up-north"
+    },
+    {
+      "title": "Sockie's Eight Stockings!",
+      "id": "-r8vPSV4Kgk",
+      "date": "2026-12-04T12:34:30.262Z",
+      "key": "57-sockie-eight-stockings"
     },
     {
       "title": "Sunbeam Slumber Song",
