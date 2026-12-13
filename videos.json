@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T00:49:35.501Z",
+  "updated": "2026-12-13T07:00:09.729Z",
   "musicals": [
     {
       "slug": "wobble-town",
@@ -709,6 +709,12 @@
       "id": "P4L-PEM1TVM",
       "key": "56-birch-jingle-antlers",
       "date": "2026-12-02T04:18:28.321Z"
+    },
+    {
+      "title": "Sockie's Eight Stockings!",
+      "id": "qfrPCA9S1I4",
+      "key": "57-sockie-eight-stockings",
+      "date": "2026-12-04T12:43:32.703Z"
     }
   ]
 }
