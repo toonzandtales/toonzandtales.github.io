@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T07:00:09.951Z",
+  "updated": "2026-12-14T21:12:12.673Z",
   "musicals": [
     {
       "slug": "wobble-town",
@@ -64,74 +64,94 @@
       "scheduleText": "All 10 episodes are out now",
       "episodes": [
         {
+          "key": "27-wobble-town-ep01",
           "date": "2026-11-25T05:24:04.657Z",
           "n": 1,
           "title": "The Runaway Cake",
           "id": "CPR_nVhjciA",
-          "at": "2026-11-27T06:00:00.000Z"
+          "at": "2026-11-27T06:00:00.000Z",
+          "seconds": 127
         },
         {
+          "key": "28-wobble-town-ep02",
           "date": "2026-11-25T07:58:04.552Z",
           "n": 2,
           "title": "Kite in the Clock Tower",
           "id": "EFDD4lKEcRw",
-          "at": "2026-11-27T06:00:00.000Z"
+          "at": "2026-11-27T06:00:00.000Z",
+          "seconds": 129
         },
         {
+          "key": "29-wobble-town-ep03",
           "date": "2026-11-25T13:39:44.914Z",
           "n": 3,
           "title": "The Great Puddle Flood",
           "id": "o8t3OgO5hTk",
-          "at": "2026-11-27T06:00:00.000Z"
+          "at": "2026-11-27T06:00:00.000Z",
+          "seconds": 126
         },
         {
+          "key": "30-wobble-town-ep04",
           "date": "2026-11-25T15:15:53.430Z",
           "n": 4,
           "title": "Biscuit's Lost Carrots",
           "id": "JD1Y1QCQhE8",
-          "at": "2026-11-27T06:00:00.000Z"
+          "at": "2026-11-27T06:00:00.000Z",
+          "seconds": 125
         },
         {
+          "key": "31-wobble-town-ep05",
           "date": "2026-11-25T17:01:57.436Z",
           "n": 5,
           "title": "Stuck in the Slide",
           "id": "JOqmZbG6F6w",
-          "at": "2026-11-27T06:00:00.000Z"
+          "at": "2026-11-27T06:00:00.000Z",
+          "seconds": 128
         },
         {
+          "key": "32-wobble-town-ep06",
           "date": "2026-11-25T18:57:53.210Z",
           "n": 6,
           "title": "The Wobbly Bridge",
           "id": "GDl3bzOwZBI",
-          "at": "2026-11-27T06:00:00.000Z"
+          "at": "2026-11-27T06:00:00.000Z",
+          "seconds": 128
         },
         {
+          "key": "33-wobble-town-ep07",
           "date": "2026-11-25T20:38:36.134Z",
           "n": 7,
           "title": "Night of the Missing Lanterns",
           "id": "JFFq_adfF-s",
-          "at": "2026-11-27T06:00:00.000Z"
+          "at": "2026-11-27T06:00:00.000Z",
+          "seconds": 132
         },
         {
+          "key": "34-wobble-town-ep08",
           "date": "2026-11-25T22:54:16.716Z",
           "n": 8,
           "title": "The Big Storm Dash",
           "id": "PeYBXAt1AbM",
-          "at": "2026-11-27T06:00:00.000Z"
+          "at": "2026-11-27T06:00:00.000Z",
+          "seconds": 130
         },
         {
+          "key": "35-wobble-town-ep09",
           "date": "2026-11-26T00:21:14.326Z",
           "n": 9,
           "title": "Who Ties the Knots?",
           "id": "IuHzzAuGcpc",
-          "at": "2026-11-27T06:00:00.000Z"
+          "at": "2026-11-27T06:00:00.000Z",
+          "seconds": 127
         },
         {
+          "key": "36-wobble-town-ep10",
           "date": "2026-11-26T01:57:59.614Z",
           "n": 10,
           "title": "The Welcome Party",
           "id": "DpkogDtFCg0",
-          "at": "2026-11-27T06:00:00.000Z"
+          "at": "2026-11-27T06:00:00.000Z",
+          "seconds": 130
         }
       ],
       "schedule": [
@@ -210,74 +230,94 @@
       "scheduleText": "All 10 episodes are out now",
       "episodes": [
         {
+          "key": "37-coral-cove-ep01",
           "date": "2026-11-26T05:55:01.736Z",
           "n": 1,
           "title": "The Shiny Shell",
           "id": "Fs_ZXNLPNmo",
-          "at": "2026-11-27T08:00:00.000Z"
+          "at": "2026-11-27T08:00:00.000Z",
+          "seconds": 122
         },
         {
+          "key": "38-coral-cove-ep02",
           "date": "2026-11-26T07:20:31.857Z",
           "n": 2,
           "title": "Sockie's Lost Socks",
           "id": "fFOhlFu6A7g",
-          "at": "2026-11-27T08:00:00.000Z"
+          "at": "2026-11-27T08:00:00.000Z",
+          "seconds": 123
         },
         {
+          "key": "39-coral-cove-ep03",
           "date": "2026-11-27T00:54:51.200Z",
           "n": 3,
           "title": "The Sleepy Whale Lullaby",
           "id": "bML307P9cXs",
-          "at": "2026-11-27T08:00:00.000Z"
+          "at": "2026-11-27T08:00:00.000Z",
+          "seconds": 131
         },
         {
+          "key": "40-coral-cove-ep04",
           "date": "2026-11-26T10:18:10.450Z",
           "n": 4,
           "title": "Bubble Trouble",
           "id": "9LSqRh8Xf_M",
-          "at": "2026-11-27T08:00:00.000Z"
+          "at": "2026-11-27T08:00:00.000Z",
+          "seconds": 138
         },
         {
+          "key": "41-coral-cove-ep05",
           "date": "2026-11-27T02:21:45.336Z",
           "n": 5,
           "title": "Mossy's Slow Race",
           "id": "Mb8L5OPQTbo",
-          "at": "2026-11-27T08:00:00.000Z"
+          "at": "2026-11-27T08:00:00.000Z",
+          "seconds": 125
         },
         {
+          "key": "42-coral-cove-ep06",
           "date": "2026-11-26T11:48:39.787Z",
           "n": 6,
           "title": "The Kelp Forest Echo",
           "id": "kY9aLu0kCXI",
-          "at": "2026-11-27T08:00:00.000Z"
+          "at": "2026-11-27T08:00:00.000Z",
+          "seconds": 131
         },
         {
+          "key": "43-coral-cove-ep07",
           "date": "2026-11-27T03:45:58.244Z",
           "n": 7,
           "title": "Tilly Comes to Visit",
           "id": "qDb-1V7A5To",
-          "at": "2026-11-27T08:00:00.000Z"
+          "at": "2026-11-27T08:00:00.000Z",
+          "seconds": 127
         },
         {
+          "key": "44-coral-cove-ep08",
           "date": "2026-11-26T13:21:00.159Z",
           "n": 8,
           "title": "The Stormy Sea Song",
           "id": "YvOQ7xKvDCI",
-          "at": "2026-11-27T08:00:00.000Z"
+          "at": "2026-11-27T08:00:00.000Z",
+          "seconds": 133
         },
         {
+          "key": "45-coral-cove-ep09",
           "date": "2026-11-27T05:21:27.855Z",
           "n": 9,
           "title": "Who Leaves the Shells?",
           "id": "bkOdQZMfegM",
-          "at": "2026-11-27T08:00:00.000Z"
+          "at": "2026-11-27T08:00:00.000Z",
+          "seconds": 128
         },
         {
+          "key": "46-coral-cove-ep10",
           "date": "2026-11-27T06:46:31.660Z",
           "n": 10,
           "title": "The Great Reef Concert",
           "id": "_S3hdi95l1U",
-          "at": "2026-11-27T08:00:00.000Z"
+          "at": "2026-11-27T08:00:00.000Z",
+          "seconds": 126
         }
       ],
       "schedule": [
@@ -348,6 +388,7 @@
       "subtitle": "The Musical Series",
       "episodes": [
         {
+          "key": "47-wattle-hill-ep01",
           "date": "2026-12-01T08:26:27.544Z",
           "n": 1,
           "title": "Special Delivery!",
@@ -355,6 +396,7 @@
           "at": null
         },
         {
+          "key": "48-wattle-hill-ep02",
           "date": "2026-11-28T12:56:55.191Z",
           "n": 2,
           "title": "The Bouncy Parcel",
@@ -382,351 +424,438 @@
       "title": "Big Tom's Tasty Morning Mix",
       "id": "O6t5YRpxV4g",
       "date": "2026-11-22T18:20:29.760Z",
-      "key": "08-big-tom-s-the-bear"
+      "key": "08-big-tom-s-the-bear",
+      "seconds": 122
     },
     {
       "title": "Birch's Jingle Antlers!",
       "id": "qd_JE-L0p9k",
       "date": "2026-12-02T04:16:00.431Z",
-      "key": "56-birch-jingle-antlers"
+      "key": "56-birch-jingle-antlers",
+      "seconds": 96
     },
     {
       "title": "Boop's Town Twirl",
       "id": "Zn1jbiu3cwc",
       "date": "2026-11-23T03:12:33.052Z",
-      "key": "13-boop-the-balloon"
+      "key": "13-boop-the-balloon",
+      "seconds": 123
     },
     {
       "title": "Bramble's Cozy Sunday Stew",
       "id": "dH3qv6Fz60w",
       "date": "2026-11-22T08:47:10.599Z",
-      "key": "02-grandpa-bramble"
+      "key": "02-grandpa-bramble",
+      "seconds": 60
     },
     {
       "title": "Christmas in the Sunshine!",
       "id": "q-0nhjcSQK8",
       "date": "2026-11-24T21:12:34.412Z",
-      "key": "25-christmas-in-the-sunshine"
+      "key": "25-christmas-in-the-sunshine",
+      "seconds": 128
     },
     {
       "title": "Duckie's Jingle Bell Christmas!",
       "id": "b3i_wYnZRew",
       "date": "2026-11-29T23:37:13.976Z",
-      "key": "50-duckie-jingle-bell-christmas"
+      "key": "50-duckie-jingle-bell-christmas",
+      "seconds": 133
     },
     {
       "title": "Fern's Gentle Wake-Up Song",
       "id": "NmnBlaNZJoE",
       "date": "2026-11-22T23:17:41.756Z",
-      "key": "07-fern-the-forest-fairy"
+      "key": "07-fern-the-forest-fairy",
+      "seconds": 138
     },
     {
       "title": "Fizzle's Christmas Wobble!",
       "id": "054_3AlNmoI",
       "date": "2026-11-29T01:28:29.157Z",
-      "key": "49-fizzle-christmas-wobble"
+      "key": "49-fizzle-christmas-wobble",
+      "seconds": 106
     },
     {
       "title": "Fizzle's Wobble Wobble Dance!",
       "id": "R0XeqkVaxcA",
       "date": "2026-11-24T13:53:03.628Z",
-      "key": "21-fizzle-wobble-dance"
+      "key": "21-fizzle-wobble-dance",
+      "seconds": 136
     },
     {
       "title": "I Rode with Santa!",
       "id": "N3S861x-tHI",
       "date": "2026-11-24T21:45:23.362Z",
-      "key": "24-i-rode-with-santa"
+      "key": "24-i-rode-with-santa",
+      "seconds": 124
     },
     {
       "title": "Kiwi's Sporty Shout",
       "id": "U7VggjkKGWQ",
       "date": "2026-11-24T04:38:00.660Z",
-      "key": "14-coach-kiwi"
+      "key": "14-coach-kiwi",
+      "seconds": 122
     },
     {
       "title": "Luli's Sea Light",
       "id": "8pnJaQfLN9A",
       "date": "2026-11-23T10:23:28.554Z",
-      "key": "11-luli-the-lantern-fish"
+      "key": "11-luli-the-lantern-fish",
+      "seconds": 129
     },
     {
       "title": "Marmalade's Parisian Day",
       "id": "Ny1HU6Z0jtk",
       "date": "2026-11-22T04:47:27.176Z",
-      "key": "12-madame-marmalade"
+      "key": "12-madame-marmalade",
+      "seconds": 60
     },
     {
       "title": "Mina's Stardust Count",
       "id": "t1vUrQsjlvI",
       "date": "2026-11-22T14:58:28.505Z",
-      "key": "05-mina-moonbeam"
+      "key": "05-mina-moonbeam",
+      "seconds": 123
     },
     {
       "title": "Peachy's Big Snowball Roll!",
       "id": "Pbw96zzduyM",
       "date": "2026-12-04T19:52:56.347Z",
-      "key": "58-peachy-snowball-roll"
+      "key": "58-peachy-snowball-roll",
+      "seconds": 95
     },
     {
       "title": "Pip's Big Splash Day",
       "id": "-ytxK56r62A",
       "date": "2026-11-22T04:47:18.398Z",
-      "key": "01-pip-the-puddle-frog"
+      "key": "01-pip-the-puddle-frog",
+      "seconds": 60
     },
     {
       "title": "Polite Paws and Roar",
       "id": "LEQ7MlkByX8",
       "date": "2026-11-22T12:16:39.323Z",
-      "key": "09-dottie-dino"
+      "key": "09-dottie-dino",
+      "seconds": 60
     },
     {
       "title": "Santa Left Me a Present!",
       "id": "hHWNVG1oRaE",
       "date": "2026-11-24T16:38:34.592Z",
-      "key": "23-santa-left-me-a-present"
+      "key": "23-santa-left-me-a-present",
+      "seconds": 126
     },
     {
       "title": "Santa Town Christmas Fête!",
       "id": "TGJosPCm3eQ",
       "date": "2026-12-01T10:34:46.415Z",
-      "key": "51-santa-town-christmas-fete"
+      "key": "51-santa-town-christmas-fete",
+      "seconds": 153
     },
     {
       "title": "Santa's Magical Toy Workshop!",
       "id": "cp8FOexu_1I",
       "date": "2026-12-01T11:53:06.892Z",
-      "key": "53-santas-magical-toy-workshop"
+      "key": "53-santas-magical-toy-workshop",
+      "seconds": 129
     },
     {
       "title": "Sir Sniffles' Great Courage Quest",
       "id": "NRtEDHcsw28",
       "date": "2026-11-22T21:17:56.061Z",
-      "key": "10-sir-sniffles-the-elephant"
+      "key": "10-sir-sniffles-the-elephant",
+      "seconds": 124
     },
     {
       "title": "Snowy Christmas Up North!",
       "id": "XynFuMLat4A",
       "date": "2026-11-24T23:09:25.075Z",
-      "key": "26-snowy-christmas-up-north"
+      "key": "26-snowy-christmas-up-north",
+      "seconds": 123
     },
     {
       "title": "Sockie's Eight Stockings!",
       "id": "-r8vPSV4Kgk",
       "date": "2026-12-04T12:34:30.262Z",
-      "key": "57-sockie-eight-stockings"
+      "key": "57-sockie-eight-stockings",
+      "seconds": 102
     },
     {
       "title": "Sunbeam Slumber Song",
       "id": "HuStrnHWPJk",
       "date": "2026-11-24T07:02:03.542Z",
-      "key": "15-nana-nightingale"
+      "key": "15-nana-nightingale",
+      "seconds": 128
     },
     {
       "title": "The Christmas Cookie Dance!",
       "id": "FopSxtWy0P8",
       "date": "2026-12-01T02:25:25.174Z",
-      "key": "54-christmas-cookie-dance"
+      "key": "54-christmas-cookie-dance",
+      "seconds": 142
     },
     {
       "title": "The Great Christmas Candyland Dance!",
       "id": "XrnfbO0JEpc",
       "date": "2026-11-29T16:45:43.882Z",
-      "key": "52-christmas-candyland-dance"
+      "key": "52-christmas-candyland-dance",
+      "seconds": 124
     },
     {
       "title": "The Sofa Scavenger Shanty",
       "id": "3wJ2c8BfStg",
       "date": "2026-11-22T04:47:34.574Z",
-      "key": "04-captain-biscuit"
+      "key": "04-captain-biscuit",
+      "seconds": 60
     },
     {
       "title": "Twig's Twinkly Treetop!",
       "id": "M-xHFDKytZk",
       "date": "2026-12-01T18:14:40.065Z",
-      "key": "55-twig-twinkly-treetop"
+      "key": "55-twig-twinkly-treetop",
+      "seconds": 95
     },
     {
       "title": "Zuzu's Sky Swim",
       "id": "DzsxuQw3p8Q",
       "date": "2026-11-22T16:33:25.441Z",
-      "key": "03-zuzu-the-star-whale"
+      "key": "03-zuzu-the-star-whale",
+      "seconds": 123
     }
   ],
   "shorts": [
     {
+      "fullId": "-ytxK56r62A",
       "title": "Pip's Big Splash Day",
       "id": "U56f0s_wBjw",
       "key": "01-pip-the-puddle-frog",
-      "date": "2026-11-24T06:01:15.200Z"
+      "date": "2026-11-24T06:01:15.200Z",
+      "seconds": 28
     },
     {
+      "fullId": "Ny1HU6Z0jtk",
       "title": "Marmalade's Parisian Day",
       "id": "TzFqGktpkzI",
       "key": "12-madame-marmalade",
-      "date": "2026-11-24T06:01:20.372Z"
+      "date": "2026-11-24T06:01:20.372Z",
+      "seconds": 28
     },
     {
+      "fullId": "3wJ2c8BfStg",
       "title": "The Sofa Scavenger Shanty",
       "id": "INZGyprFcrI",
       "key": "04-captain-biscuit",
-      "date": "2026-11-24T06:01:25.310Z"
+      "date": "2026-11-24T06:01:25.310Z",
+      "seconds": 28
     },
     {
+      "fullId": "dH3qv6Fz60w",
       "title": "Bramble's Cozy Sunday Stew",
       "id": "GIYrZ2pEJ_w",
       "key": "02-grandpa-bramble",
-      "date": "2026-11-24T06:01:30.983Z"
+      "date": "2026-11-24T06:01:30.983Z",
+      "seconds": 28
     },
     {
+      "fullId": "LEQ7MlkByX8",
       "title": "Polite Paws and Roar",
       "id": "Dga81PP4SZY",
       "key": "09-dottie-dino",
-      "date": "2026-11-24T06:01:42.366Z"
+      "date": "2026-11-24T06:01:42.366Z",
+      "seconds": 28
     },
     {
+      "fullId": "t1vUrQsjlvI",
       "title": "Mina's Stardust Count",
       "id": "ZYbr4voJUFg",
       "key": "05-mina-moonbeam",
-      "date": "2026-11-24T06:01:47.433Z"
+      "date": "2026-11-24T06:01:47.433Z",
+      "seconds": 28
     },
     {
+      "fullId": "DzsxuQw3p8Q",
       "title": "Zuzu's Sky Swim",
       "id": "wjUPsBioOWI",
       "key": "03-zuzu-the-star-whale",
-      "date": "2026-11-24T06:01:51.690Z"
+      "date": "2026-11-24T06:01:51.690Z",
+      "seconds": 28
     },
     {
+      "fullId": "O6t5YRpxV4g",
       "title": "Big Tom's Tasty Morning Mix",
       "id": "_QBNHRAqLg0",
       "key": "08-big-tom-s-the-bear",
-      "date": "2026-11-24T06:01:56.271Z"
+      "date": "2026-11-24T06:01:56.271Z",
+      "seconds": 28
     },
     {
+      "fullId": "NRtEDHcsw28",
       "title": "Sir Sniffles' Great Courage Quest",
       "id": "h5kc510QTtc",
       "key": "10-sir-sniffles-the-elephant",
-      "date": "2026-11-24T06:02:01.459Z"
+      "date": "2026-11-24T06:02:01.459Z",
+      "seconds": 28
     },
     {
+      "fullId": "NmnBlaNZJoE",
       "title": "Fern's Gentle Wake-Up Song",
       "id": "6etGftYBeEY",
       "key": "07-fern-the-forest-fairy",
-      "date": "2026-11-24T06:02:06.698Z"
+      "date": "2026-11-24T06:02:06.698Z",
+      "seconds": 28
     },
     {
+      "fullId": "Zn1jbiu3cwc",
       "title": "Boop's Town Twirl",
       "id": "ImEvEWxZ5I4",
       "key": "13-boop-the-balloon",
-      "date": "2026-11-24T06:02:11.680Z"
+      "date": "2026-11-24T06:02:11.680Z",
+      "seconds": 28
     },
     {
+      "fullId": "8pnJaQfLN9A",
       "title": "Luli's Sea Light",
       "id": "MGxtZc-0SLA",
       "key": "11-luli-the-lantern-fish",
-      "date": "2026-11-24T06:02:17.134Z"
+      "date": "2026-11-24T06:02:17.134Z",
+      "seconds": 28
     },
     {
+      "fullId": "U7VggjkKGWQ",
       "title": "Kiwi's Sporty Shout",
       "id": "I4-RQiTQv60",
       "key": "14-coach-kiwi",
-      "date": "2026-11-24T06:02:27.484Z"
+      "date": "2026-11-24T06:02:27.484Z",
+      "seconds": 28
     },
     {
+      "fullId": "HuStrnHWPJk",
       "title": "Sunbeam Slumber Song",
       "id": "IyvuXJACYfQ",
       "key": "15-nana-nightingale",
-      "date": "2026-11-24T07:10:56.929Z"
+      "date": "2026-11-24T07:10:56.929Z",
+      "seconds": 28
     },
     {
+      "fullId": "R0XeqkVaxcA",
       "title": "Fizzle's Wobble Wobble Dance!",
       "id": "jQXJ9HHXlmc",
       "key": "21-fizzle-wobble-dance",
-      "date": "2026-11-24T13:55:12.208Z"
+      "date": "2026-11-24T13:55:12.208Z",
+      "seconds": 28
     },
     {
+      "fullId": "hHWNVG1oRaE",
       "title": "Santa Left Me a Present!",
       "id": "pQNmiBJvf_M",
       "key": "23-santa-left-me-a-present",
-      "date": "2026-11-24T16:42:23.890Z"
+      "date": "2026-11-24T16:42:23.890Z",
+      "seconds": 28
     },
     {
+      "fullId": "q-0nhjcSQK8",
       "title": "Christmas in the Sunshine!",
       "id": "Z3T2qjeGD9E",
       "key": "25-christmas-in-the-sunshine",
-      "date": "2026-11-24T21:18:36.311Z"
+      "date": "2026-11-24T21:18:36.311Z",
+      "seconds": 28
     },
     {
+      "fullId": "N3S861x-tHI",
       "title": "I Rode with Santa!",
       "id": "GBh6JxIP10o",
       "key": "24-i-rode-with-santa",
-      "date": "2026-11-24T21:48:03.567Z"
+      "date": "2026-11-24T21:48:03.567Z",
+      "seconds": 28
     },
     {
+      "fullId": "XynFuMLat4A",
       "title": "Snowy Christmas Up North!",
       "id": "tA7GkIdADXE",
       "key": "26-snowy-christmas-up-north",
-      "date": "2026-11-24T23:12:56.725Z"
+      "date": "2026-11-24T23:12:56.725Z",
+      "seconds": 28
     },
     {
+      "fullId": "054_3AlNmoI",
       "title": "Fizzle's Christmas Wobble!",
       "id": "DvQvg5FMQgI",
       "key": "49-fizzle-christmas-wobble",
-      "date": "2026-11-29T06:22:46.528Z"
+      "date": "2026-11-29T06:22:46.528Z",
+      "seconds": 28
     },
     {
+      "fullId": "XrnfbO0JEpc",
       "title": "The Great Christmas Candyland Dance!",
       "id": "chQYNaPO13U",
       "key": "52-christmas-candyland-dance",
-      "date": "2026-11-29T16:48:38.634Z"
+      "date": "2026-11-29T16:48:38.634Z",
+      "seconds": 28
     },
     {
+      "fullId": "b3i_wYnZRew",
       "title": "Duckie's Jingle Bell Christmas!",
       "id": "wDp3nDcK1Ko",
       "key": "50-duckie-jingle-bell-christmas",
-      "date": "2026-11-29T23:39:17.386Z"
+      "date": "2026-11-29T23:39:17.386Z",
+      "seconds": 28
     },
     {
+      "fullId": "TGJosPCm3eQ",
       "title": "Santa Town Christmas Fête!",
       "id": "_E5doyyS0pY",
       "key": "51-santa-town-christmas-fete",
-      "date": "2026-11-30T10:12:41.504Z"
+      "date": "2026-11-30T10:12:41.504Z",
+      "seconds": 28
     },
     {
+      "fullId": "FopSxtWy0P8",
       "title": "The Christmas Cookie Dance!",
       "id": "kae1cigMoDQ",
       "key": "54-christmas-cookie-dance",
-      "date": "2026-12-01T02:34:52.509Z"
+      "date": "2026-12-01T02:34:52.509Z",
+      "seconds": 28
     },
     {
+      "fullId": "cp8FOexu_1I",
       "title": "Santa's Magical Toy Workshop!",
       "id": "5aBdFKb7LFI",
       "key": "53-santas-magical-toy-workshop",
-      "date": "2026-12-01T12:15:27.186Z"
+      "date": "2026-12-01T12:15:27.186Z",
+      "seconds": 28
     },
     {
+      "fullId": "M-xHFDKytZk",
       "title": "Twig's Twinkly Treetop!",
       "id": "yvP3s0nYMww",
       "key": "55-twig-twinkly-treetop",
-      "date": "2026-12-01T18:17:17.694Z"
+      "date": "2026-12-01T18:17:17.694Z",
+      "seconds": 28
     },
     {
+      "fullId": "qd_JE-L0p9k",
       "title": "Birch's Jingle Antlers!",
       "id": "P4L-PEM1TVM",
       "key": "56-birch-jingle-antlers",
-      "date": "2026-12-02T04:18:28.321Z"
+      "date": "2026-12-02T04:18:28.321Z",
+      "seconds": 28
     },
     {
+      "fullId": "-r8vPSV4Kgk",
       "title": "Sockie's Eight Stockings!",
       "id": "qfrPCA9S1I4",
       "key": "57-sockie-eight-stockings",
-      "date": "2026-12-04T12:43:32.703Z"
+      "date": "2026-12-04T12:43:32.703Z",
+      "seconds": 28
     },
     {
+      "fullId": "Pbw96zzduyM",
       "title": "Peachy's Big Snowball Roll!",
       "id": "Ffrkf3k8sf4",
       "key": "58-peachy-snowball-roll",
-      "date": "2026-12-04T19:55:02.475Z"
+      "date": "2026-12-04T19:55:02.475Z",
+      "seconds": 28
     }
   ]
 }
