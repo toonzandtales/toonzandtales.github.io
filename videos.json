@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T07:00:09.729Z",
+  "updated": "2026-12-14T07:00:09.951Z",
   "musicals": [
     {
       "slug": "wobble-town",
@@ -463,6 +463,12 @@
       "key": "05-mina-moonbeam"
     },
     {
+      "title": "Peachy's Big Snowball Roll!",
+      "id": "Pbw96zzduyM",
+      "date": "2026-12-04T19:52:56.347Z",
+      "key": "58-peachy-snowball-roll"
+    },
+    {
       "title": "Pip's Big Splash Day",
       "id": "-ytxK56r62A",
       "date": "2026-11-22T04:47:18.398Z",
@@ -715,6 +721,12 @@
       "id": "qfrPCA9S1I4",
       "key": "57-sockie-eight-stockings",
       "date": "2026-12-04T12:43:32.703Z"
+    },
+    {
+      "title": "Peachy's Big Snowball Roll!",
+      "id": "Ffrkf3k8sf4",
+      "key": "58-peachy-snowball-roll",
+      "date": "2026-12-04T19:55:02.475Z"
     }
   ]
 }
