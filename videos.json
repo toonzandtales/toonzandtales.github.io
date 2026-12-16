@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T07:00:09.719Z",
+  "updated": "2026-12-16T07:00:10.981Z",
   "musicals": [
     {
       "slug": "wobble-town",
@@ -617,6 +617,13 @@
       "seconds": 60
     },
     {
+      "title": "Tilly's Twinkly Harbour Lights!",
+      "id": "KKWu6J7PhiY",
+      "date": "2026-12-12T16:41:42.152Z",
+      "key": "60-tilly-harbour-lights",
+      "seconds": 114
+    },
+    {
       "title": "Twig's Twinkly Treetop!",
       "id": "M-xHFDKytZk",
       "date": "2026-12-01T18:14:40.065Z",
@@ -869,7 +876,16 @@
       "title": "Dumpling's Wobbly Christmas Pudding!",
       "id": "jtQFwDQC9O8",
       "key": "59-dumpling-wobbly-pudding",
-      "date": "2026-12-12T16:41:18.327Z"
+      "date": "2026-12-12T16:41:18.327Z",
+      "seconds": 28
+    },
+    {
+      "fullId": "KKWu6J7PhiY",
+      "title": "Tilly's Twinkly Harbour Lights!",
+      "id": "suU6nblNjME",
+      "key": "60-tilly-harbour-lights",
+      "date": "2026-12-12T16:41:47.569Z",
+      "seconds": 28
     }
   ]
 }
