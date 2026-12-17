@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T07:00:10.981Z",
+  "updated": "2026-12-17T04:04:39.203Z",
   "musicals": [
     {
       "slug": "wobble-town",
@@ -456,6 +456,13 @@
       "seconds": 128
     },
     {
+      "title": "Dozy's Teacup Bed",
+      "id": "i9l3OnozDm4",
+      "date": "2026-12-13T09:58:18.187Z",
+      "key": "82-dozy-dormouse",
+      "seconds": 139
+    },
+    {
       "title": "Duckie's Jingle Bell Christmas!",
       "id": "b3i_wYnZRew",
       "date": "2026-11-29T23:37:13.976Z",
@@ -517,6 +524,13 @@
       "date": "2026-11-22T04:47:27.176Z",
       "key": "12-madame-marmalade",
       "seconds": 60
+    },
+    {
+      "title": "Mellow's Slow, Slow Snuggle",
+      "id": "78ZziG292dY",
+      "date": "2026-12-13T04:13:51.215Z",
+      "key": "81-mellow-sloth",
+      "seconds": 142
     },
     {
       "title": "Mina's Stardust Count",
@@ -629,6 +643,13 @@
       "date": "2026-12-01T18:14:40.065Z",
       "key": "55-twig-twinkly-treetop",
       "seconds": 95
+    },
+    {
+      "title": "Wattle Hill Christmas Parcels!",
+      "id": "pK4x8lf5nSU",
+      "date": "2026-12-12T16:42:09.571Z",
+      "key": "61-wattle-hill-christmas-parcels",
+      "seconds": 100
     },
     {
       "title": "Zuzu's Sky Swim",
@@ -885,6 +906,30 @@
       "id": "suU6nblNjME",
       "key": "60-tilly-harbour-lights",
       "date": "2026-12-12T16:41:47.569Z",
+      "seconds": 28
+    },
+    {
+      "fullId": "pK4x8lf5nSU",
+      "title": "Wattle Hill Christmas Parcels!",
+      "id": "HIYF6RAGrOg",
+      "key": "61-wattle-hill-christmas-parcels",
+      "date": "2026-12-12T16:42:16.622Z",
+      "seconds": 28
+    },
+    {
+      "fullId": "78ZziG292dY",
+      "title": "Mellow's Slow, Slow Snuggle",
+      "id": "KxIYbDqDOSI",
+      "key": "81-mellow-sloth",
+      "date": "2026-12-13T04:13:57.315Z",
+      "seconds": 28
+    },
+    {
+      "fullId": "i9l3OnozDm4",
+      "title": "Dozy's Teacup Bed",
+      "id": "trAL1Ib462Y",
+      "key": "82-dozy-dormouse",
+      "date": "2026-12-13T09:58:23.551Z",
       "seconds": 28
     }
   ]
