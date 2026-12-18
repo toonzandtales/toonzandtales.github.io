@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T07:00:06.546Z",
+  "updated": "2026-12-18T07:00:15.031Z",
   "musicals": [
     {
       "slug": "wobble-town",
@@ -456,6 +456,20 @@
       "seconds": 128
     },
     {
+      "title": "Clover's Cloud Blanket",
+      "id": "zi0pXaFFHFs",
+      "date": "2026-12-13T15:28:11.187Z",
+      "key": "83-clover-lamb",
+      "seconds": 147
+    },
+    {
+      "title": "Cocoa's Warm Milk Dream",
+      "id": "sTK0OLRKmo4",
+      "date": "2026-12-13T20:50:38.434Z",
+      "key": "84-cocoa-bear",
+      "seconds": 147
+    },
+    {
       "title": "Dozy's Teacup Bed",
       "id": "i9l3OnozDm4",
       "date": "2026-12-13T09:58:18.187Z",
@@ -496,6 +510,13 @@
       "date": "2026-11-24T13:53:03.628Z",
       "key": "21-fizzle-wobble-dance",
       "seconds": 136
+    },
+    {
+      "title": "Gus and Big Tom's Gingerbread Bake!",
+      "id": "49uHZHMqhqk",
+      "date": "2026-12-12T16:42:41.463Z",
+      "key": "62-gus-tom-gingerbread-bake",
+      "seconds": 98
     },
     {
       "title": "I Rode with Santa!",
@@ -917,6 +938,14 @@
       "seconds": 28
     },
     {
+      "fullId": "49uHZHMqhqk",
+      "title": "Gus and Big Tom's Gingerbread Bake!",
+      "id": "dVCipJXAhcU",
+      "key": "62-gus-tom-gingerbread-bake",
+      "date": "2026-12-12T16:42:47.734Z",
+      "seconds": 28
+    },
+    {
       "fullId": "78ZziG292dY",
       "title": "Mellow's Slow, Slow Snuggle",
       "id": "KxIYbDqDOSI",
@@ -930,6 +959,22 @@
       "id": "trAL1Ib462Y",
       "key": "82-dozy-dormouse",
       "date": "2026-12-13T09:58:23.551Z",
+      "seconds": 28
+    },
+    {
+      "fullId": "zi0pXaFFHFs",
+      "title": "Clover's Cloud Blanket",
+      "id": "AX7UnK74zR0",
+      "key": "83-clover-lamb",
+      "date": "2026-12-13T15:28:17.313Z",
+      "seconds": 28
+    },
+    {
+      "fullId": "sTK0OLRKmo4",
+      "title": "Cocoa's Warm Milk Dream",
+      "id": "SVM0675Z00o",
+      "key": "84-cocoa-bear",
+      "date": "2026-12-13T20:50:44.738Z",
       "seconds": 28
     }
   ]
