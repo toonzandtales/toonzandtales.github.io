@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T07:00:15.031Z",
+  "updated": "2026-12-19T07:00:13.362Z",
   "musicals": [
     {
       "slug": "wobble-town",
@@ -512,6 +512,13 @@
       "seconds": 136
     },
     {
+      "title": "Glimmer's Goodnight Glow",
+      "id": "xnXsTkaA5F0",
+      "date": "2026-12-14T08:36:29.919Z",
+      "key": "86-glimmer-firefly",
+      "seconds": 144
+    },
+    {
       "title": "Gus and Big Tom's Gingerbread Bake!",
       "id": "49uHZHMqhqk",
       "date": "2026-12-12T16:42:41.463Z",
@@ -554,6 +561,13 @@
       "seconds": 142
     },
     {
+      "title": "Mina Spots Santa's Sleigh!",
+      "id": "VvtrJ2F5BDw",
+      "date": "2026-12-12T16:43:07.686Z",
+      "key": "63-mina-santa-sleigh",
+      "seconds": 110
+    },
+    {
       "title": "Mina's Stardust Count",
       "id": "t1vUrQsjlvI",
       "date": "2026-11-22T14:58:28.505Z",
@@ -566,6 +580,13 @@
       "date": "2026-12-04T19:52:56.347Z",
       "key": "58-peachy-snowball-roll",
       "seconds": 95
+    },
+    {
+      "title": "Pebble's Rocking Waves",
+      "id": "dbCiGQjj1Js",
+      "date": "2026-12-14T02:40:18.130Z",
+      "key": "85-pebble-seal",
+      "seconds": 148
     },
     {
       "title": "Pip's Big Splash Day",
@@ -946,6 +967,14 @@
       "seconds": 28
     },
     {
+      "fullId": "VvtrJ2F5BDw",
+      "title": "Mina Spots Santa's Sleigh!",
+      "id": "ilQG1V654tI",
+      "key": "63-mina-santa-sleigh",
+      "date": "2026-12-12T16:43:16.206Z",
+      "seconds": 28
+    },
+    {
       "fullId": "78ZziG292dY",
       "title": "Mellow's Slow, Slow Snuggle",
       "id": "KxIYbDqDOSI",
@@ -975,6 +1004,22 @@
       "id": "SVM0675Z00o",
       "key": "84-cocoa-bear",
       "date": "2026-12-13T20:50:44.738Z",
+      "seconds": 28
+    },
+    {
+      "fullId": "dbCiGQjj1Js",
+      "title": "Pebble's Rocking Waves",
+      "id": "-VHoRCqw5N0",
+      "key": "85-pebble-seal",
+      "date": "2026-12-14T02:40:23.266Z",
+      "seconds": 28
+    },
+    {
+      "fullId": "xnXsTkaA5F0",
+      "title": "Glimmer's Goodnight Glow",
+      "id": "H3bmFLoEB50",
+      "key": "86-glimmer-firefly",
+      "date": "2026-12-14T08:36:35.362Z",
       "seconds": 28
     }
   ]
