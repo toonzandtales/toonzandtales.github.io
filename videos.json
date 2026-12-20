@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T07:00:13.362Z",
+  "updated": "2026-12-20T07:00:15.094Z",
   "musicals": [
     {
       "slug": "wobble-town",
@@ -449,6 +449,13 @@
       "seconds": 60
     },
     {
+      "title": "Bramble's Shell Bedtime",
+      "id": "xgtKzsABqw8",
+      "date": "2026-12-14T18:13:51.743Z",
+      "key": "88-bramble-turtle",
+      "seconds": 154
+    },
+    {
       "title": "Christmas in the Sunshine!",
       "id": "q-0nhjcSQK8",
       "date": "2026-11-24T21:12:34.412Z",
@@ -498,6 +505,13 @@
       "seconds": 138
     },
     {
+      "title": "Five More Sleeps!",
+      "id": "AdYSCNrP3XQ",
+      "date": "2026-12-12T16:43:35.763Z",
+      "key": "64-five-more-sleeps",
+      "seconds": 102
+    },
+    {
       "title": "Fizzle's Christmas Wobble!",
       "id": "054_3AlNmoI",
       "date": "2026-11-29T01:28:29.157Z",
@@ -545,6 +559,13 @@
       "date": "2026-11-23T10:23:28.554Z",
       "key": "11-luli-the-lantern-fish",
       "seconds": 129
+    },
+    {
+      "title": "Maple's Quiet Walk Home",
+      "id": "p7F83Fe21Ug",
+      "date": "2026-12-14T19:50:07.294Z",
+      "key": "87-maple-fawn",
+      "seconds": 136
     },
     {
       "title": "Marmalade's Parisian Day",
@@ -975,6 +996,14 @@
       "seconds": 28
     },
     {
+      "fullId": "AdYSCNrP3XQ",
+      "title": "Five More Sleeps!",
+      "id": "JKhZOyYlxoY",
+      "key": "64-five-more-sleeps",
+      "date": "2026-12-12T16:43:42.257Z",
+      "seconds": 28
+    },
+    {
       "fullId": "78ZziG292dY",
       "title": "Mellow's Slow, Slow Snuggle",
       "id": "KxIYbDqDOSI",
@@ -1020,6 +1049,22 @@
       "id": "H3bmFLoEB50",
       "key": "86-glimmer-firefly",
       "date": "2026-12-14T08:36:35.362Z",
+      "seconds": 28
+    },
+    {
+      "fullId": "xgtKzsABqw8",
+      "title": "Bramble's Shell Bedtime",
+      "id": "KddJS6vTpOc",
+      "key": "88-bramble-turtle",
+      "date": "2026-12-14T18:13:57.053Z",
+      "seconds": 28
+    },
+    {
+      "fullId": "p7F83Fe21Ug",
+      "title": "Maple's Quiet Walk Home",
+      "id": "hcKHYk1NcAk",
+      "key": "87-maple-fawn",
+      "date": "2026-12-14T19:50:12.397Z",
       "seconds": 28
     }
   ]
