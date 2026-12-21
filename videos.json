@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T07:00:15.094Z",
+  "updated": "2026-12-21T07:00:15.317Z",
   "musicals": [
     {
       "slug": "wobble-town",
@@ -477,6 +477,13 @@
       "seconds": 147
     },
     {
+      "title": "Dotty's Jingle Bell Hunt!",
+      "id": "KQRzGv0yAwM",
+      "date": "2026-12-12T16:35:54.813Z",
+      "key": "73-dotty-jingle-bell-hunt",
+      "seconds": 97
+    },
+    {
       "title": "Dozy's Teacup Bed",
       "id": "i9l3OnozDm4",
       "date": "2026-12-13T09:58:18.187Z",
@@ -624,6 +631,13 @@
       "seconds": 60
     },
     {
+      "title": "Ripple's Bubble Bath Night",
+      "id": "UGA70bM_Aic",
+      "date": "2026-12-15T03:46:19.242Z",
+      "key": "89-ripple-otter",
+      "seconds": 143
+    },
+    {
       "title": "Santa Left Me a Present!",
       "id": "hHWNVG1oRaE",
       "date": "2026-11-24T16:38:34.592Z",
@@ -713,6 +727,13 @@
       "date": "2026-12-12T16:42:09.571Z",
       "key": "61-wattle-hill-christmas-parcels",
       "seconds": 100
+    },
+    {
+      "title": "Wisp Counts the Stars",
+      "id": "9njbC-DcX30",
+      "date": "2026-12-15T05:33:39.958Z",
+      "key": "90-wisp-owl",
+      "seconds": 142
     },
     {
       "title": "Zuzu's Sky Swim",
@@ -956,6 +977,14 @@
       "seconds": 28
     },
     {
+      "fullId": "KQRzGv0yAwM",
+      "title": "Dotty's Jingle Bell Hunt!",
+      "id": "hhXhAggaceQ",
+      "key": "73-dotty-jingle-bell-hunt",
+      "date": "2026-12-12T16:36:01.109Z",
+      "seconds": 28
+    },
+    {
       "fullId": "yCuowAtZ60c",
       "title": "Dumpling's Wobbly Christmas Pudding!",
       "id": "jtQFwDQC9O8",
@@ -1065,6 +1094,22 @@
       "id": "hcKHYk1NcAk",
       "key": "87-maple-fawn",
       "date": "2026-12-14T19:50:12.397Z",
+      "seconds": 28
+    },
+    {
+      "fullId": "UGA70bM_Aic",
+      "title": "Ripple's Bubble Bath Night",
+      "id": "_NRWXPzR2i8",
+      "key": "89-ripple-otter",
+      "date": "2026-12-15T03:46:25.010Z",
+      "seconds": 28
+    },
+    {
+      "fullId": "9njbC-DcX30",
+      "title": "Wisp Counts the Stars",
+      "id": "IoAZuzxWPiw",
+      "key": "90-wisp-owl",
+      "date": "2026-12-15T05:33:45.876Z",
       "seconds": 28
     }
   ]
