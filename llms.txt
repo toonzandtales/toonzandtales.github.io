@@ -1,9 +1,36 @@
 # Toonz and Tales
 
-> Original sing-along songs and weekly story-song musicals for toddlers and preschoolers, with animal characters. Free to watch on YouTube. This site has no ads, sign-ups or tracking.
+> Original sing-along songs and weekly story-song musicals for toddlers and preschoolers, with animal characters, plus the all-ages animated comic series Tinker & Bolt Oddities. Free to watch on YouTube. This site has no ads, sign-ups or tracking.
 
 - YouTube channel: https://www.youtube.com/@ToonzAndTales
 - Website: https://toonzandtales.github.io/
+
+## Series for all ages
+- [Tinker & Bolt Oddities](https://toonzandtales.github.io/tinker-and-bolt/): comic-style animated mystery-comedy series for all ages. A teen tech-mage (Tinker), a deadpan mechanic robot (Bolt) and a tiny receptionist robot (Pip) fix impossible machines in the steampunk city of New Brasswick. Episodes: Ep 1 The Runaway Toaster (https://www.youtube.com/watch?v=CXk_07GPJTY). Playlist: https://www.youtube.com/playlist?list=PLPp774Do3RwY
+
+Q: What is Tinker & Bolt Oddities?
+A: Tinker & Bolt Oddities is a comic-style animated mystery-comedy series for all ages from Toonz and Tales. A teenage tech-mage called Tinker, a deadpan mechanic robot called Bolt and a tiny receptionist robot called Pip run a repair shop in the steampunk city of New Brasswick and take on the problems nobody else will touch.
+
+Q: Where can I watch it?
+A: Every episode is free on the Toonz and Tales YouTube channel, in the Tinker & Bolt Oddities playlist: https://www.youtube.com/playlist?list=PLPp774Do3RwY
+
+Q: Do I have to watch the episodes in order?
+A: No. Every case is a fresh start in the same shop on the same street, so you can jump in anywhere. Watching in order lets you get to know the neighbours and the recurring characters.
+
+Q: Who is it for?
+A: It is made for all ages. It is a gentle adventure with humour, mystery and a little spookiness, and no violence beyond cartoon mischief. It is not made specifically for toddlers; our toddler sing-along songs are on the rest of this site.
+
+Q: Who are the main characters?
+A: Tinker (a teen tech-mage), Bolt (a mechanic robot) and Pip (the shop receptionist).
+
+Q: What is a motion comic?
+A: A motion comic brings comic-book style pictures to life with movement, camera moves, voices, sound effects and a score. Tinker & Bolt Oddities uses illustrated panels and animated shots in a comic style.
+
+Q: How is it made?
+A: The illustrations, animation, voices and music are created with AI tools under human direction, and the videos are labelled as AI-made on YouTube.
+
+Q: How long are the episodes?
+A: Episode 1 is about six minutes. Later episodes are longer, from about fourteen to twenty-six minutes.
 
 ## Musicals
 - Wobble Town Rescue Crew: In every episode the crew helps someone in Wobble Town, and a mystery knot keeps turning up. Who is tying them? Watch in order! All 10 episodes are out now. Released so far: 10 of 10.
@@ -48,7 +75,9 @@
 - [Fizzle's Christmas Wobble!](https://toonzandtales.github.io/watch/054_3AlNmoI/) ([YouTube](https://www.youtube.com/watch?v=054_3AlNmoI))
 - [Fizzle's Wobble Wobble Dance!](https://toonzandtales.github.io/watch/R0XeqkVaxcA/) ([YouTube](https://www.youtube.com/watch?v=R0XeqkVaxcA))
 - [Glimmer's Goodnight Glow](https://toonzandtales.github.io/watch/xnXsTkaA5F0/) ([YouTube](https://www.youtube.com/watch?v=xnXsTkaA5F0))
+- [Gumnut's Rainy Window](https://toonzandtales.github.io/watch/ND6b6Hq7nLs/) ([YouTube](https://www.youtube.com/watch?v=ND6b6Hq7nLs))
 - [Gus and Big Tom's Gingerbread Bake!](https://toonzandtales.github.io/watch/49uHZHMqhqk/) ([YouTube](https://www.youtube.com/watch?v=49uHZHMqhqk))
+- [Hazel's Sleepy Den](https://toonzandtales.github.io/watch/_QA1BWwRRb8/) ([YouTube](https://www.youtube.com/watch?v=_QA1BWwRRb8))
 - [I Rode with Santa!](https://toonzandtales.github.io/watch/N3S861x-tHI/) ([YouTube](https://www.youtube.com/watch?v=N3S861x-tHI))
 - [Kiwi's Sporty Shout](https://toonzandtales.github.io/watch/U7VggjkKGWQ/) ([YouTube](https://www.youtube.com/watch?v=U7VggjkKGWQ))
 - [Luli's Sea Light](https://toonzandtales.github.io/watch/8pnJaQfLN9A/) ([YouTube](https://www.youtube.com/watch?v=8pnJaQfLN9A))
@@ -68,6 +97,7 @@
 - [Sir Sniffles' Great Courage Quest](https://toonzandtales.github.io/watch/NRtEDHcsw28/) ([YouTube](https://www.youtube.com/watch?v=NRtEDHcsw28))
 - [Snowy Christmas Up North!](https://toonzandtales.github.io/watch/XynFuMLat4A/) ([YouTube](https://www.youtube.com/watch?v=XynFuMLat4A))
 - [Sockie's Eight Stockings!](https://toonzandtales.github.io/watch/-r8vPSV4Kgk/) ([YouTube](https://www.youtube.com/watch?v=-r8vPSV4Kgk))
+- [Sorrel's Tiptoe Gift Run!](https://toonzandtales.github.io/watch/nCy-Kg55O7g/) ([YouTube](https://www.youtube.com/watch?v=nCy-Kg55O7g))
 - [Sunbeam Slumber Song](https://toonzandtales.github.io/watch/HuStrnHWPJk/) ([YouTube](https://www.youtube.com/watch?v=HuStrnHWPJk))
 - [The Christmas Cookie Dance!](https://toonzandtales.github.io/watch/FopSxtWy0P8/) ([YouTube](https://www.youtube.com/watch?v=FopSxtWy0P8))
 - [The Great Christmas Candyland Dance!](https://toonzandtales.github.io/watch/XrnfbO0JEpc/) ([YouTube](https://www.youtube.com/watch?v=XrnfbO0JEpc))

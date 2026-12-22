@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T07:00:15.317Z",
+  "updated": "2026-12-22T01:33:55.111Z",
   "musicals": [
     {
       "slug": "wobble-town",
@@ -540,11 +540,25 @@
       "seconds": 144
     },
     {
+      "title": "Gumnut's Rainy Window",
+      "id": "ND6b6Hq7nLs",
+      "date": "2026-12-15T16:13:42.874Z",
+      "key": "92-gumnut-koala",
+      "seconds": 136
+    },
+    {
       "title": "Gus and Big Tom's Gingerbread Bake!",
       "id": "49uHZHMqhqk",
       "date": "2026-12-12T16:42:41.463Z",
       "key": "62-gus-tom-gingerbread-bake",
       "seconds": 98
+    },
+    {
+      "title": "Hazel's Sleepy Den",
+      "id": "_QA1BWwRRb8",
+      "date": "2026-12-15T10:50:19.887Z",
+      "key": "91-hazel-fox",
+      "seconds": 141
     },
     {
       "title": "I Rode with Santa!",
@@ -678,6 +692,13 @@
       "date": "2026-12-04T12:34:30.262Z",
       "key": "57-sockie-eight-stockings",
       "seconds": 102
+    },
+    {
+      "title": "Sorrel's Tiptoe Gift Run!",
+      "id": "nCy-Kg55O7g",
+      "date": "2026-12-12T16:36:47.532Z",
+      "key": "76-sorrel-tiptoe-gift-run",
+      "seconds": 100
     },
     {
       "title": "Sunbeam Slumber Song",
@@ -985,6 +1006,14 @@
       "seconds": 28
     },
     {
+      "fullId": "nCy-Kg55O7g",
+      "title": "Sorrel's Tiptoe Gift Run!",
+      "id": "FH1T9-clxoc",
+      "key": "76-sorrel-tiptoe-gift-run",
+      "date": "2026-12-12T16:37:01.605Z",
+      "seconds": 28
+    },
+    {
       "fullId": "yCuowAtZ60c",
       "title": "Dumpling's Wobbly Christmas Pudding!",
       "id": "jtQFwDQC9O8",
@@ -1110,6 +1139,22 @@
       "id": "IoAZuzxWPiw",
       "key": "90-wisp-owl",
       "date": "2026-12-15T05:33:45.876Z",
+      "seconds": 28
+    },
+    {
+      "fullId": "_QA1BWwRRb8",
+      "title": "Hazel's Sleepy Den",
+      "id": "rVIeoUWIxkU",
+      "key": "91-hazel-fox",
+      "date": "2026-12-15T10:50:25.430Z",
+      "seconds": 28
+    },
+    {
+      "fullId": "ND6b6Hq7nLs",
+      "title": "Gumnut's Rainy Window",
+      "id": "lHxobicyTFw",
+      "key": "92-gumnut-koala",
+      "date": "2026-12-15T16:13:47.910Z",
       "seconds": 28
     }
   ]
