@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T01:46:15.617Z",
+  "updated": "2026-12-23T07:00:38.825Z",
   "musicals": [
     {
       "slug": "wobble-town",
@@ -463,6 +463,13 @@
       "seconds": 128
     },
     {
+      "title": "Clementine's Big Soft Yawn",
+      "id": "xpU71Q8vvMs",
+      "date": "2026-12-15T21:52:24.764Z",
+      "key": "93-clementine-elephant",
+      "seconds": 137
+    },
+    {
       "title": "Clover's Cloud Blanket",
       "id": "zi0pXaFFHFs",
       "date": "2026-12-13T15:28:11.187Z",
@@ -589,6 +596,13 @@
       "seconds": 136
     },
     {
+      "title": "Marlo's Jingle Goat Dance!",
+      "id": "2zhDfEE1q4I",
+      "date": "2026-12-12T16:37:47.745Z",
+      "key": "77-marlo-jingle-goat-dance",
+      "seconds": 106
+    },
+    {
       "title": "Marmalade's Parisian Day",
       "id": "Ny1HU6Z0jtk",
       "date": "2026-11-22T04:47:27.176Z",
@@ -615,6 +629,13 @@
       "date": "2026-11-22T14:58:28.505Z",
       "key": "05-mina-moonbeam",
       "seconds": 123
+    },
+    {
+      "title": "Nutmeg's Quiet Music Box",
+      "id": "uPDOQTH8wqI",
+      "date": "2026-12-16T06:31:41.196Z",
+      "key": "94-nutmeg-kitten",
+      "seconds": 136
     },
     {
       "title": "Peachy's Big Snowball Roll!",
@@ -736,6 +757,13 @@
       "seconds": 114
     },
     {
+      "title": "Tumble's Tinsel Tumble!",
+      "id": "smLrH6j4SyU",
+      "date": "2026-12-12T16:37:27.474Z",
+      "key": "75-tumble-tinsel-tumble",
+      "seconds": 113
+    },
+    {
       "title": "Twig's Twinkly Treetop!",
       "id": "M-xHFDKytZk",
       "date": "2026-12-01T18:14:40.065Z",
@@ -755,6 +783,13 @@
       "date": "2026-12-15T05:33:39.958Z",
       "key": "90-wisp-owl",
       "seconds": 142
+    },
+    {
+      "title": "Zigzag's Tall, Tall Christmas Tree!",
+      "id": "HVZhSUV8Hy0",
+      "date": "2026-12-12T16:36:25.555Z",
+      "key": "74-zigzag-tall-christmas-tree",
+      "seconds": 104
     },
     {
       "title": "Zuzu's Sky Swim",
@@ -1006,11 +1041,35 @@
       "seconds": 28
     },
     {
+      "fullId": "HVZhSUV8Hy0",
+      "title": "Zigzag's Tall, Tall Christmas Tree!",
+      "id": "wNx_vRYqWyE",
+      "key": "74-zigzag-tall-christmas-tree",
+      "date": "2026-12-12T16:36:54.180Z",
+      "seconds": 28
+    },
+    {
       "fullId": "nCy-Kg55O7g",
       "title": "Sorrel's Tiptoe Gift Run!",
       "id": "FH1T9-clxoc",
       "key": "76-sorrel-tiptoe-gift-run",
       "date": "2026-12-12T16:37:01.605Z",
+      "seconds": 28
+    },
+    {
+      "fullId": "smLrH6j4SyU",
+      "title": "Tumble's Tinsel Tumble!",
+      "id": "b_Xudl8EPCQ",
+      "key": "75-tumble-tinsel-tumble",
+      "date": "2026-12-12T16:37:54.212Z",
+      "seconds": 28
+    },
+    {
+      "fullId": "2zhDfEE1q4I",
+      "title": "Marlo's Jingle Goat Dance!",
+      "id": "yU7jVwj_xFM",
+      "key": "77-marlo-jingle-goat-dance",
+      "date": "2026-12-12T16:38:00.705Z",
       "seconds": 28
     },
     {
@@ -1155,6 +1214,22 @@
       "id": "lHxobicyTFw",
       "key": "92-gumnut-koala",
       "date": "2026-12-15T16:13:47.910Z",
+      "seconds": 28
+    },
+    {
+      "fullId": "xpU71Q8vvMs",
+      "title": "Clementine's Big Soft Yawn",
+      "id": "G7YmoLLh4_E",
+      "key": "93-clementine-elephant",
+      "date": "2026-12-15T21:52:30.167Z",
+      "seconds": 28
+    },
+    {
+      "fullId": "uPDOQTH8wqI",
+      "title": "Nutmeg's Quiet Music Box",
+      "id": "AlxDd_6beZQ",
+      "key": "94-nutmeg-kitten",
+      "date": "2026-12-16T06:31:46.392Z",
       "seconds": 28
     }
   ]
