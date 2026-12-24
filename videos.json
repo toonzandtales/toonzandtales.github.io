@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T07:00:38.825Z",
+  "updated": "2026-12-24T07:00:28.226Z",
   "musicals": [
     {
       "slug": "wobble-town",
@@ -722,6 +722,13 @@
       "seconds": 100
     },
     {
+      "title": "Sumac Counts the Lanterns",
+      "id": "ncaLAizOPlM",
+      "date": "2026-12-16T05:11:51.480Z",
+      "key": "96-sumac-redpanda",
+      "seconds": 138
+    },
+    {
       "title": "Sunbeam Slumber Song",
       "id": "HuStrnHWPJk",
       "date": "2026-11-24T07:02:03.542Z",
@@ -755,6 +762,12 @@
       "date": "2026-12-12T16:41:42.152Z",
       "key": "60-tilly-harbour-lights",
       "seconds": 114
+    },
+    {
+      "title": "Truffle Tucks In the Toys",
+      "id": "_IF6sqzEjIQ",
+      "date": "2026-12-16T11:11:27.348Z",
+      "key": "95-truffle-piglet"
     },
     {
       "title": "Tumble's Tinsel Tumble!",
@@ -1225,11 +1238,27 @@
       "seconds": 28
     },
     {
+      "fullId": "ncaLAizOPlM",
+      "title": "Sumac Counts the Lanterns",
+      "id": "0FZq9RK7mVs",
+      "key": "96-sumac-redpanda",
+      "date": "2026-12-16T05:11:56.267Z",
+      "seconds": 28
+    },
+    {
       "fullId": "uPDOQTH8wqI",
       "title": "Nutmeg's Quiet Music Box",
       "id": "AlxDd_6beZQ",
       "key": "94-nutmeg-kitten",
       "date": "2026-12-16T06:31:46.392Z",
+      "seconds": 28
+    },
+    {
+      "fullId": "_IF6sqzEjIQ",
+      "title": "Truffle Tucks In the Toys",
+      "id": "lJz9DyS7Fg4",
+      "key": "95-truffle-piglet",
+      "date": "2026-12-16T11:11:32.893Z",
       "seconds": 28
     }
   ]
