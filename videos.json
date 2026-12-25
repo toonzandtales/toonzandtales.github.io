@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T07:00:28.226Z",
+  "updated": "2026-12-25T07:00:09.686Z",
   "musicals": [
     {
       "slug": "wobble-town",
@@ -767,7 +767,8 @@
       "title": "Truffle Tucks In the Toys",
       "id": "_IF6sqzEjIQ",
       "date": "2026-12-16T11:11:27.348Z",
-      "key": "95-truffle-piglet"
+      "key": "95-truffle-piglet",
+      "seconds": 139
     },
     {
       "title": "Tumble's Tinsel Tumble!",
