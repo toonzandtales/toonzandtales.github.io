@@ -6,7 +6,7 @@
 - Website: https://toonzandtales.github.io/
 
 ## Series for all ages
-- [Tinker & Bolt Oddities](https://toonzandtales.github.io/tinker-and-bolt/): comic-style animated mystery-comedy series for all ages. A teen tech-mage (Tinker), a deadpan mechanic robot (Bolt) and a tiny receptionist robot (Pip) fix impossible machines in the steampunk city of New Brasswick. Episodes: Ep 1 The Runaway Toaster (https://www.youtube.com/watch?v=CXk_07GPJTY); Ep 2 The Thing That Stole the Silence (https://www.youtube.com/watch?v=qd8YFIEG9zE); Ep 3 The Day the Machines Forgot (https://www.youtube.com/watch?v=_ZMqwwUMq9k). Playlist: https://www.youtube.com/playlist?list=PLPp774Do3RwY
+- [Tinker & Bolt Oddities](https://toonzandtales.github.io/tinker-and-bolt/): comic-style animated mystery-comedy series for all ages. A teen tech-mage (Tinker), a deadpan mechanic robot (Bolt) and a tiny receptionist robot (Pip) fix impossible machines in the steampunk city of New Brasswick. Episodes: Ep 1 The Runaway Toaster (https://www.youtube.com/watch?v=CXk_07GPJTY); Ep 2 The Thing That Stole the Silence (https://www.youtube.com/watch?v=qd8YFIEG9zE); Ep 3 The Day the Machines Forgot (https://www.youtube.com/watch?v=_ZMqwwUMq9k); Ep 4 The Day Before Yesterday (https://www.youtube.com/watch?v=dWfmTu_ipEA); Ep 5 The Ghost Inside the Machine (https://www.youtube.com/watch?v=zp_0sjXfYm4); Ep 6 The Long Way to Red (https://www.youtube.com/watch?v=qe_zo0eAkQo). Playlist: https://www.youtube.com/playlist?list=PLPp774Do3RwY
 
 Q: What is Tinker & Bolt Oddities?
 A: Tinker & Bolt Oddities is a comic-style animated mystery-comedy series for all ages from Toonz and Tales. A teenage tech-mage called Tinker, a deadpan mechanic robot called Bolt and a tiny receptionist robot called Pip run a repair shop in the steampunk city of New Brasswick and take on the problems nobody else will touch.
@@ -25,6 +25,9 @@ A: Tinker (a teen tech-mage), Bolt (a mechanic robot) and Pip (the shop receptio
 
 Q: What is a motion comic?
 A: A motion comic brings comic-book style pictures to life with movement, camera moves, voices, sound effects and a score. Tinker & Bolt Oddities uses illustrated panels and animated shots in a comic style.
+
+Q: Which episode has the flying van and the rocket catch?
+A: Episode 6, "The Long Way to Red". The crew takes their yellow delivery van to Mars, where it learns to fly, and giant brass hands catch the rocket on the way home. It was inspired by SpaceX catching its returning rockets with a launch tower and by the dream of a Tesla flying car. It is a cartoon tribute, not affiliated with or endorsed by SpaceX or Tesla.
 
 Q: How is it made?
 A: The illustrations, animation, voices and music are created with AI tools under human direction, and the videos are labelled as AI-made on YouTube.
