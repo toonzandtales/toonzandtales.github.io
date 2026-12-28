@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T07:00:14.795Z",
+  "updated": "2026-12-28T07:00:12.716Z",
   "musicals": [
     {
       "slug": "wobble-town",
@@ -769,6 +769,12 @@
       "date": "2026-11-22T04:47:34.574Z",
       "key": "04-captain-biscuit",
       "seconds": 60
+    },
+    {
+      "title": "Three More Sleeps to the New Year!",
+      "id": "WwAXfUsbko0",
+      "date": "2026-12-12T16:39:23.803Z",
+      "key": "80-skitter-three-sleeps-new-year"
     },
     {
       "title": "Tilly's Twinkly Harbour Lights!",
